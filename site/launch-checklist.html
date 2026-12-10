@@ -1,0 +1,280 @@
+<title>Takusut Launch Checklist</title>
+<meta name="claude:search" content="A launch checklist for a cat grooming shop, from buying a business SIM to going live on TikTok Shop and Shopee. Tick off each step, copy the exact messages to paste, open the if-stuck fixes, and answer seven status questions. Looks like a packing-table job card with a progress strip and a big next-up card. Also known as a to-do list, runbook or launch tracker.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="css">
+/* VOICE everyday work tool, read at a packing table on a phone
+   IDEA a job card clipped to the packing table: one next task, big, then the ticket list
+   PICTURE the next-up card over a 9-stage progress strip that fills as boxes are ticked
+   COLOUR brand cream ground #F6F1EA, brand ink #2E2A26, ginger #C8641E for "send Claude", green #2F7D4F for done
+   TYPE Figtree 800 display + Figtree text
+   LAYOUT laptop: title row, next-up card + status column side by side, list below; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#F6F1EA,#1d1a17);--card:light-dark(#fffdf9,#27231f);--ink:light-dark(#2E2A26,#f1ebe2);--mute:light-dark(#6b6259,#b3a99d);--line:light-dark(#e2d8cb,#3a342e);--ginger:light-dark(#b4571a,#f0975a);--gingerbg:light-dark(#fbe9dc,#3b2618);--ok:light-dark(#2F7D4F,#6cc28f);--okbg:light-dark(#e3f1e7,#1f3328);--hero:light-dark(#2E2A26,#0f0d0b);--heroink:#F6F1EA}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding-block:24px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}
+.sub{color:var(--mute);margin:6px 0 0}
+.save{font-size:14px;color:var(--mute);white-space:nowrap}
+.save b{color:var(--ink)}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;align-items:start}
+.hero{background:var(--hero);color:var(--heroink);border-radius:18px;padding:22px 22px 20px}
+.hero .lab{font-size:14px;opacity:.75}
+.hero h2{font-size:clamp(24px,3.4vw,34px);line-height:1.1;letter-spacing:-.02em;margin:6px 0 8px;font-weight:800}
+.hero p{margin:0 0 16px;opacity:.9}
+.hero button.big{background:#F6F1EA;color:#2E2A26;border:0;border-radius:12px;font:600 16px Figtree,sans-serif;padding:12px 18px;min-height:44px;cursor:pointer}
+.hero button.big:hover{background:#fff}
+.strip{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;margin-top:20px}
+.seg{height:10px;border-radius:5px;background:rgba(246,241,234,.18);overflow:hidden;cursor:pointer;border:0;padding:0}
+.seg i{display:block;height:100%;background:#8fd3a8}
+.seg.cur{outline:2px solid #F6F1EA;outline-offset:2px}
+.stripl{display:flex;justify-content:space-between;font-size:13px;opacity:.75;margin-top:8px;gap:8px}
+.count{font-size:clamp(40px,6vw,60px);font-weight:800;line-height:1;letter-spacing:-.03em}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.panel h3{margin:0 0 4px;font-size:18px}
+.panel .hint{color:var(--mute);font-size:14px;margin:0 0 12px}
+.q{padding:10px 0;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0}
+.qt{font-weight:600;font-size:15px}
+.opts{display:flex;gap:6px;margin:6px 0 4px}
+.opts button{flex:1;min-height:40px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;font:600 15px Figtree,sans-serif;cursor:pointer}
+.opts button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.qa{font-size:14px;color:var(--mute);min-height:1.4em}
+.qline{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.qline code{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:15px}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:600 14px Figtree,sans-serif;padding:8px 12px;min-height:40px;cursor:pointer}
+.btn:hover{border-color:var(--ink)}
+.dates{margin-top:18px}
+.dates ol{list-style:none;margin:0;padding:0}
+.dates li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.dates li:first-child{border-top:0}
+.dates b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.sec{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.sec>summary{list-style:none;cursor:pointer;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:12px;align-items:center}
+.sec>summary::-webkit-details-marker{display:none}
+.sec h2{margin:0;font-size:20px;letter-spacing:-.01em}
+.sec .when{color:var(--mute);font-size:14px}
+.pill{font-size:14px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--bg);white-space:nowrap}
+.pill.done{background:var(--okbg);color:var(--ok)}
+.item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 10px;padding:14px 18px;border-top:1px solid var(--line)}
+.item.claude{background:var(--gingerbg)}
+.cb{width:32px;height:32px;margin:2px 0 0 4px;border:2px solid var(--ink);border-radius:9px;background:transparent;cursor:pointer;display:grid;place-items:center;padding:0}
+.cb svg{opacity:0}
+.item.on .cb{background:var(--ok);border-color:var(--ok)}
+.item.on .cb svg{opacity:1}
+.item.on .it{text-decoration:line-through;color:var(--mute)}
+.it{font-weight:600;font-size:17px;line-height:1.35}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--ginger);margin-left:6px;text-decoration:none}
+.dd{color:var(--ink);font-size:15px;margin-top:2px}
+.item.on .dd{display:none}
+.body{grid-column:2}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0 6px;font:14px/1.5 ui-monospace,Menlo,monospace}
+.stuck{margin-top:6px;font-size:15px}
+.stuck summary{cursor:pointer;color:var(--ginger);font-weight:600;min-height:32px;display:flex;align-items:center}
+.stuck ul{margin:4px 0 0;padding-left:20px}
+.foot{color:var(--mute);font-size:14px;margin-top:20px}
+.btn:focus-visible,.cb:focus-visible,.opts button:focus-visible,.seg:focus-visible,summary:focus-visible,.big:focus-visible{outline:3px solid var(--ginger);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.item{padding:12px 14px;grid-template-columns:40px minmax(0,1fr)}.sec>summary{padding:14px}.hero{padding:18px}}
+</style>
+<div class="wrap" id="app"></div>
+<script type="application/json" id="state">{"done":{},"status":{},"saved":""}</script>
+<script id="main">
+{
+const STATE_EL = document.getElementById('state');
+let S;
+try { S = JSON.parse(STATE_EL.textContent); } catch (e) { S = {done:{},status:{},saved:''}; }
+S.done = S.done || {}; S.status = S.status || {};
+
+const SECTIONS = [
+ {id:'s0', short:'Tonight', title:'Get ready', when:'Tonight · Thu 10 Dec · about 1 h', items:[
+  {id:'sim', t:'Buy the business prepaid SIM', d:'Any telco: Hotlink, Tune Talk, Yes, U Mobile or redONE (about RM10). Bring your IC. Put it in your phone’s 2nd SIM slot. Add a calendar reminder to top up every 2 months; if the number expires you lose access to the shops.', stuck:['The shop says your IC already has the maximum number of prepaid lines → buy from a different telco.','No signal or not activated after 1 hour → restart the phone; ask the counter to check the registration went through.']},
+  {id:'g2fa', t:'Turn on 2-Step Verification on the takusut Gmail', d:'myaccount.google.com → Security → 2-Step Verification → use the new SIM number.'},
+  {id:'ssm', t:'SSM certificate as a PDF, plus the exact registration number', d:'ezbiz.ssm.com.my → My Business → Print → save as PDF. Write down the number exactly as printed.', stuck:['SSM expired → renew in ezbiz (sole-prop is about RM30–60/year, paid online) and download the new PDF.']},
+  {id:'ic', t:'IC photos, front and back', d:'Flat on a table, daylight, all four corners showing, no glare.'},
+  {id:'bank', t:'Bank proof: account name and number', d:'Best: an account in the SSM business name. Otherwise a personal account in exactly your IC/SSM name. A statement or app screenshot is fine.'},
+  {id:'card', t:'Turn ON overseas and online card payments', d:'Bank app → Card settings → Overseas / online transactions → ON. Most declined 1688 and Cloudflare payments come from this being off.'},
+  {id:'addr', t:'Write your address in standard format', d:'Example: No 12, Jalan ABC 3/4, Taman XYZ, 47300 Petaling Jaya, Selangor.'},
+  {id:'pw', t:'Password manager or notebook ready', d:'You’ll create about 10 accounts. Note the account, login email, phone and password for each. Never reuse EcomForges passwords.'}
+ ]},
+ {id:'s1', short:'Fri 11', title:'Social accounts', when:'Fri 11 Dec · about 30 min', items:[
+  {id:'tt', t:'TikTok @takusut', d:'Log out of your personal TikTok first → Sign up → Use phone → business SIM → 6-digit code → username takusut (fallback takusut.my) → Edit profile: name Takusut + bio below → Settings → Account → Switch to Business Account → category Pet → Account → Email → add the takusut Gmail. Don’t post yet.', copy:'Long-hair cat grooming. Tak kusut lagi.\nBrush → Comb → Finish 🐾 For Persian, Maine Coon & long-hair cats.', stuck:['Can’t verify the new number → sign up with the takusut Gmail instead and add the phone later (Settings → Account → Phone).','Use mobile data, not Wi-Fi, and switch any VPN off.','“Verify you’re human” keeps repeating → close the app fully and retry on mobile data; still failing → wait 1 hour.','“Too many attempts” → stop for 24 hours. Don’t create a second account in the meantime.','“Number already registered” → Forgot password via SMS; that old account becomes yours; rename it to takusut.','Can’t switch to Business → new accounts sometimes wait 24–48 h. Do it tomorrow.']},
+  {id:'ig', t:'Instagram @takusut (1 hour after TikTok)', d:'Add account → Create new account → business SIM → username takusut → Settings → Account type and tools → Switch to professional → Business → Pet Supplies. Same bio as TikTok. Accounts Centre → Contact info → add the takusut Gmail.', stuck:['Asked for a selfie video → do it; it’s only used for verification.','Same phone fixes as TikTok.']},
+  {id:'fb', t:'Facebook Page “Takusut”', d:'On your personal Facebook (PC): ☰ → Pages → Create new Page → name Takusut, category Pet Supplies → Create. Then Page → Settings → Linked accounts → Instagram → Connect @takusut. Nobody sees which personal account owns the Page.'}
+ ]},
+ {id:'s2', short:'Fri 11', title:'Apply to both shops', when:'Fri 11 Dec · about 60 min on PC', items:[
+  {id:'tts', t:'Apply for TikTok Shop', d:'seller-my.tiktok.com → Sign up with the takusut Gmail + business SIM → Local Seller → Enterprise SSM = Sole proprietorship / Partnership; Sdn Bhd = Corporation → upload SSM PDF + IC → SSM number exactly as printed → shop name Takusut → category Pet Supplies → warehouse, pickup and return address = home → Submit → screenshot “Under review”. Then Account → Linked TikTok accounts → Link official account (@takusut).', stuck:['Document “unclear” → retake IC photos in daylight; export the SSM from ezbiz as a PDF, not a phone photo.','“Name mismatch” → use the bank account whose name matches the SSM; if none, open an SME account later and add it then.','“Category requires approval” → pick Pet Supplies → Others for now.','It asks you to link a TikTok account before you can finish → finish the TikTok step first.']},
+  {id:'shp', t:'Apply for Shopee', d:'seller.shopee.com.my → Sign up with the takusut Gmail + business SIM, username takusut → shop name Takusut → pickup = home → turn ON SPX Express and J&T Express → Business information: Business/Company → SSM PDF + IC → Finance → Bank Accounts → Add → Shop Profile → paste the description → Vacation mode OFF. No products yet.', copy:'Takusut — long-hair cat grooming tools. 3-step kit: Brush → Comb → Finish. For Persian, Maine Coon and mixed long-hair cats. Ships from KL within 1 working day.\nTakusut — alat dandanan kucing bulu panjang. Set 3 langkah: Sikat → Sisir → Kemas. Dihantar dari KL dalam 1 hari bekerja.', stuck:['Review takes longer than 5 working days → Seller Centre → Help Centre → chat: “Business verification pending since [date], SSM [number]”. Don’t resubmit; it restarts the queue.']},
+  {id:'c1', claude:1, t:'Tell Claude: both shops “under review”', d:'Or paste the exact rejection text. Don’t re-apply after a rejection before checking with Claude; repeat rejections can lock out the SSM.'}
+ ]},
+ {id:'s3', short:'Sat 12', title:'Suppliers and forwarder', when:'Sat 12 Dec · about 3 h', items:[
+  {id:'tb', t:'Taobao account, then 1688 via Taobao login', d:'Taobao app → 注册 → +60 → business SIM → code → password. 1688 app → 淘宝账号登录 → approve in Taobao. Translate with Google Lens or Chrome’s Translate.', stuck:['SMS doesn’t arrive → tap 重新发送 after 60 s; check the +60; switch between Wi-Fi and mobile data.','Some new prepaid SIMs block international SMS at zero credit or in the first 24 h → top up, wait a day, retry.','Slider check (滑块验证) fails → drag slowly to the end; retry in 10 minutes.']},
+  {id:'ali', t:'Alipay (optional)', d:'Register with +60 → verify identity → 我的 → 银行卡 → 添加 your card.', stuck:['Card rejected or a passport is needed → skip Alipay. The forwarder’s “pay on behalf” (代付) service pays the supplier for you for about 3–5%.']},
+  {id:'rfq1', t:'Message 5 slicker-brush suppliers', d:'1688 → search 长毛猫 自清洁针梳 一键退毛 → 筛选 → tick 源头工厂 → sort by 销量. Open the top 8 and keep the 5 that best pass: 源头工厂 or 实力商家 badge · shop 3+ years · 回头率 20%+ · video shows one push retracting the pins · ball-tipped or coated pins · no brand logo · not a copy of Hertzko, Safari, FURminator or Pecute. On each: 客服 → paste:', copy:'您好！我是马来西亚的电商卖家，想采购猫用自清洁针梳（长毛猫用）。\n请确认以下规格：\n1. 针长：15mm或以上（长毛猫用）\n2. 针头：圆珠或涂层，不刮伤皮肤\n3. 一键退毛，按一下针完全缩回（不要拨杆式）\n4. 刷头宽度约9-10cm，整体重量130g以内\n5. 不锈钢针，无品牌logo（白牌）\n采购数量：首单150个，之后每月300-1000个（海运）。\n请报价：150个单价、500个单价、1000个单价，以及发货到广州/义乌仓库的运费和发货时间。\n可以先拍一段按键退毛的视频给我看吗？谢谢！\n另外请告诉我：春节放假从哪天到哪天？1月20日下单的话，春节前还能发货吗？', stuck:['“起订量500” (minimum 500) → reply: 首单150个可以吗？如果可以，价格可以稍高一点。','They ask about an invoice (发票) → reply: 不需要发票，谢谢。','Can’t read the reply → long-press → Translate, or screenshot it for Claude.']},
+  {id:'rfq2', t:'Message 3 comb suppliers', d:'Search 猫梳 不锈钢 双排梳 → 源头工厂 → 销量 → top 3 with ★4.5+ → chat → paste. If a shop only sells one of the two combs, message a second shop for the other.', copy:'您好！我想采购两款猫梳：\nA. 不锈钢双排梳（一边宽齿一边密齿），长度约19cm，圆头齿不伤皮肤，无logo\nB. 小号密齿梳（脸部/跳蚤梳），长度约10cm，无logo\n首单各130个，之后每月300-1000个。请报价130/500/1000个单价、重量、发货时间和到广州/义乌仓库运费。谢谢！\n另外请告诉我：春节放假从哪天到哪天？1月20日下单的话，春节前还能发货吗？'},
+  {id:'fu', t:'6 hours later: chase anyone who hasn’t replied', copy:'您好，请问今天可以报价吗？我们这周要下单。谢谢！'},
+  {id:'fw', t:'WhatsApp 2–3 Malaysian forwarders', d:'Google “1688 taobao forwarder Malaysia air sea”. Look for: air rate to West Malaysia of RM22/kg or less, door delivery to KL, insurance, a 代付 (pay on behalf) service.', copy:'Hi, I\'m buying ~30 kg of pet grooming brushes and combs from 1688 (3 suppliers), shipping by air to KL (West Malaysia). Please share: air rate per kg, volumetric formula, insurance, consolidation fee, and your 代付 (pay on behalf) fee. Thanks!', stuck:['Minimum of 50 kg or more → skip that forwarder; most accept from 1 kg.']},
+  {id:'fw2', t:'Register with the cheapest forwarder that replied within 2 hours', d:'Sign up with the takusut Gmail + business SIM. Copy its “warehouse address / 仓库地址” exactly, including your member code (e.g. TKS1234).'},
+  {id:'c2', claude:1, t:'Send Claude the quotes', d:'Screenshots of the chats, or research/04-supplier-quotes.csv. Claude picks supplier A, two backups and the exact quantities.'}
+ ]},
+ {id:'s4', short:'Mon 14', title:'Pay for stock', when:'Mon 14 Dec · about 1 h', items:[
+  {id:'pre', t:'Send supplier A the before-paying message', d:'Wait for 好的 / 可以 / 没问题 (OK) before paying.', copy:'下单前确认：1）针长15mm以上，圆珠/涂层针头；2）一键完全退毛；3）每个独立包装（OPP袋）；4）发货前请拍5个随机产品的退毛视频给我。如果收到货有质量问题（针脱落、按键失灵），请同意补发或退款。可以吗？'},
+  {id:'ord', t:'Place and pay the 1688 orders', d:'Quantities from Claude (usually 150 slickers + 130 two-sided combs + 130 face combs + 2 sample slickers each from backups B and C). Each product: 规格 → quantity → 立即订购 → 收货地址 → 新增 → paste the forwarder warehouse address, member code in 收货人 → pay with Alipay, or choose 找人代付 and send the link to the forwarder.', stuck:['Supplier can’t ship before 20 Dec → ask 现货可以发吗？ (“can you ship from stock?”). If not, switch to backup B.']},
+  {id:'paid', t:'Tell the supplier you’ve paid', copy:'已付款，请发货前拍视频，谢谢！'},
+  {id:'log', t:'Log every payment so far', d:'Amount in RM, what it was for, date. On paper until the dashboard is live.'}
+ ]},
+ {id:'s5', short:'15 Dec', title:'Packaging', when:'Mon 14 – Tue 15 Dec · about 1.5 h on Shopee', items:[
+  {id:'pk1', t:'Kraft mailer boxes 24×13×5 cm × 200', d:'Plain kraft, E-flute. Buy only from sellers with ★4.8+, 1k+ sold, shipping from Malaysia.'},
+  {id:'pk2', t:'A6 thermal label printer (RM200 or less)', d:'Listing must say it supports TikTok Shop & Shopee AWB.'},
+  {id:'pk3', t:'Labels, tape, filler and a phone tripod', d:'A6 thermal sticker 100×150 × 500 · kraft paper tape × 2 · crinkle paper shred 1 kg · table phone tripod.'},
+  {id:'cv1', t:'Canva: round sticker 5 × 5 cm', d:'White circle, TAKUSUT bold in #2E2A26, “Tak kusut lagi.” small underneath → Download → PDF Print with crop marks.'},
+  {id:'cv2', t:'Canva: insert card 10.5 × 14.8 cm', d:'Background #F6F1EA, card text from decisions/10-packaging-insert.md, Apps → QR Code → https://takusut.com/guide → PDF Print.'},
+  {id:'pr', t:'Order prints on Shopee', d:'“sticker printing custom round 5cm” × 500 and “flyer printing A6 300gsm” × 300. Upload the PDFs in the order chat.'}
+ ]},
+ {id:'s6', short:'Wed 16', title:'Dashboard and guide online', when:'Wed 16 Dec · about 40 min on PC', items:[
+  {id:'db1', t:'Deploy the dashboard', d:'Follow README → “Dashboard: deploy”, steps 1–4. D1 Console: open 0001_schema.sql on GitHub → Raw → copy → Execute; then 0002_seed.sql. Allow the Cloudflare GitHub app for project-side only. Production branch: claude/new-session-6eyphe. Zero Trust plan: Free.', stuck:['Any error → screenshot it and send it to Claude.','Zero Trust asks for a card → enter it; the Free plan costs RM0.']},
+  {id:'db2', t:'Custom address ops.takusut.com (recommended)', d:'Workers & Pages → takusut-ops → Settings → Domains & Routes → Add → Custom domain → ops.takusut.com. Point the Access application at it.'},
+  {id:'gd', t:'Grooming guide live at takusut.com/guide', d:'README → “Public grooming guide”. Then scan your Canva card’s QR with the phone to test it.'},
+  {id:'db3', t:'First dashboard entries', d:'Budget & cash: Capital in +5000, then every payment as a negative amount. Data & settings: Day 1 = 2027-01-04, shops “under review”. On the phone: open the dashboard → Add to Home screen.'},
+  {id:'c3', claude:1, t:'Tell Claude: “dashboard live”', d:'Or send a screenshot of the error.'}
+ ]},
+ {id:'s7', short:'16–18', title:'Admin while stock travels', when:'Wed 16 – Fri 18 Dec · about 1 h', items:[
+  {id:'acc', t:'Message the EcomForges accountant', copy:'Quick question for a separate side business (sole-prop SSM, online marketplace sales, expected <RM500k/yr): (1) Does the e-invoicing exemption apply to us at this turnover? (2) How should I record monthly profit transfers from this business to EcomForges — capital contribution or director\'s loan — and what paperwork do you need?'},
+  {id:'ar', t:'Chat auto-replies + 10 quick replies (once each shop is approved)', d:'Copy from decisions/09-customer-service.md. TikTok: Seller Center → Customer Service → Settings. Shopee: Customer Service → Chat Assistant.'},
+  {id:'snap', t:'Product research snapshot 2', d:'Download research/01-product-validation-template.xlsx → same listings: fill sold_snapshot2, overwrite rating_count → upload it back (replace).'},
+  {id:'com', t:'Commission rate screenshots', d:'TikTok Seller Center → search “commission” → Pet Supplies → Dog & Cat Grooming row with the column headers visible, plus any New Seller banner. Shopee → search “commission” → the Pets row. Upload both to research/.'},
+  {id:'c4', claude:1, t:'Tell Claude: “snapshot 2 + commission screenshots uploaded”', d:'Claude confirms or adjusts the price and the ads floor.'},
+  {id:'air', t:'When every parcel shows 已入库: consolidate and ship by air', d:'Forwarder → My parcels → 合并打包 → Air → declare “Pet grooming brushes and combs (plastic + stainless steel)” at the real value → pay freight. Dashboard: Inventory → Purchase orders → add (120 kits, cost, air, in_transit, ETA); Budget → freight as negative.', stuck:['A supplier hasn’t shipped after 3 days → 请问什么时候发货？','Still nothing after 5 days → 申请退款 (request refund) and tell Claude; it switches you to backup B.','KL delivery stalls over 25 Dec or 1 Jan → WhatsApp the forwarder for the date; if it’s after 6 Jan, tell Claude.']}
+ ]},
+ {id:'s8', short:'Launch', title:'Stock lands → go live', when:'Target arrival Mon 28 Dec · launch Mon 4 Jan', items:[
+  {id:'qc', t:'Quality check (about 45 min)', d:'Every slicker: press 3 times, all pins go below the pad · 20 brushes: light stroke on your forearm, no scratches · ruler on 3 brushes, pins 14 mm+ (write it down) · drop 3 from 1 m, no cracks · fingernail along 20 combs of each type, no burrs · weigh one kit and one packed mailer. Log it in Inventory → QC log.', stuck:['More than 5% of any item fails → stop and send Claude photos + counts.']},
+  {id:'ph', t:'Photos and B-roll (about 2 h, daylight)', d:'Shot lists in decisions/06-listings.md: 9 images, 10 clips, hands only. Use the measured pin length and weights in the size chart.'},
+  {id:'li', t:'Listings on TikTok Shop and Shopee', d:'Copy from decisions/06-listings.md. Stock: Kit = kits on hand − 10; 2-Cat Kit and Brush only = spare slickers. Upload only now: the 120-day fee waiver starts at the first upload.'},
+  {id:'c5', claude:1, t:'Send Claude both product links + the QC numbers', d:'Claude checks everything before launch.'},
+  {id:'af', t:'Affiliate setup', d:'TikTok Seller Center → Affiliate (decisions/07, steps 1–3): open collaboration 15%, samples ON, approval Manual · targeted plan T1-Launch 20% · Shop Ads commission 10%.'},
+  {id:'vo', t:'Launch voucher on both shops', d:'RM5 off, minimum spend RM39, 300 claims, Day 1 to Day 14.'},
+  {id:'d1', t:'Go live and set the real Day 1 in the dashboard', d:'Data & settings → Day 1. Every gate date recalculates from it.'}
+ ]}
+];
+
+const QS = [
+ ['Business SIM and social accounts',['No SIM yet, no accounts','SIM bought, TikTok/IG/FB not done','SIM + TikTok/IG/FB all done','Other: tell Claude']],
+ ['TikTok Shop and Shopee',['Not applied','Applied, under review','Approved','Other / rejected: send the text']],
+ ['Suppliers and stock',['Nothing sent','Requests sent, quotes in hand','Paid; in transit or arrived','Other: tell Claude']],
+ ['Dashboard',['Not deployed','Deployed, nothing entered','Deployed with entries','Other: tell Claude']],
+ ['Listings, Day 1, orders, creators',['Nothing live','Live, no orders yet','Live with orders/creators','Other: tell Claude']],
+ ['Commission rate-card screenshots',['Not taken','Taken, not uploaded','Uploaded','Other: tell Claude']],
+ ['Product research snapshot 2',['Not done','Done, not uploaded','Uploaded','Other: tell Claude']]
+];
+
+const DATES = [['10 Jan','Day 7 gate'],['18 Jan','CNY air top-up check (/reorder)'],['24 Jan','Day 21 gate'],['25–28 Jan','Payday voucher RM4 off'],['2 Feb','Day 30 gate'],['6–7 Feb','Chinese New Year'],['17 Feb','Day 45 gate: continue or close'],['4 Mar','Day 60 gate']];
+const ALL = SECTIONS.flatMap(s => s.items.map(i => ({...i, sec:s})));
+
+const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tick = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+let canWrite = true, saveMsg = '', openSec = null;
+
+function secDone(s){ return s.items.filter(i => S.done[i.id]).length; }
+function render(){
+ const total = ALL.length, done = ALL.filter(i => S.done[i.id]).length;
+ const next = ALL.find(i => !S.done[i.id]);
+ const curSec = next ? next.sec.id : null;
+ const ans = QS.map((q,k) => S.status['q'+(k+1)] ? (k+1)+S.status['q'+(k+1)] : null);
+ const ansLine = ans.every(Boolean) ? ans.join(' ') : '';
+ const savedTxt = saveMsg || (S.saved ? 'Saved ' + esc(S.saved) : 'Ticks save automatically');
+ let h = `<div class="top"><div><h1>Takusut launch checklist</h1><p class="sub">From the SIM to Day 1. Tick as you go; it saves for your PC and phone.</p></div><div class="save" aria-live="polite">${savedTxt}</div></div>`;
+ h += `<div class="grid"><div><section class="hero">`;
+ if (next){
+  h += `<div class="lab">Next up · ${esc(next.sec.when)}</div><h2>${esc(next.t)}</h2>${next.d ? `<p>${esc(next.d)}</p>` : ''}<button class="big" data-goto="${next.id}">Open this step</button>`;
+ } else {
+  h += `<div class="lab">All steps ticked</div><h2>You’re live. Run /daily each morning.</h2>`;
+ }
+ h += `<div class="strip">${SECTIONS.map(s => `<button class="seg${s.id===curSec?' cur':''}" data-sec="${s.id}" aria-label="${esc(s.title)}: ${secDone(s)} of ${s.items.length} done"><i style="width:${Math.round(100*secDone(s)/s.items.length)}%"></i></button>`).join('')}</div>`;
+ h += `<div class="stripl"><span>Tonight</span><span><b class="count" style="font-size:22px">${done}</b> / ${total} done</span><span>Day 1 · 4 Jan</span></div></section>`;
+ h += SECTIONS.map(s => {
+  const n = secDone(s), all = n === s.items.length;
+  const open = openSec ? openSec === s.id : s.id === curSec;
+  return `<details class="sec" id="${s.id}"${open?' open':''}><summary><div><h2>${esc(s.title)}</h2><div class="when">${esc(s.when)}</div></div><span class="pill${all?' done':''}">${n} / ${s.items.length}</span></summary>${s.items.map(i => {
+   const on = !!S.done[i.id];
+   return `<div class="item${on?' on':''}${i.claude?' claude':''}" id="i-${i.id}"><button class="cb" data-tick="${i.id}" aria-pressed="${on}" aria-label="Done: ${esc(i.t)}">${tick}</button><div><div class="it">${esc(i.t)}${i.claude?'<span class="tag">Send to Claude</span>':''}</div>${i.d?`<div class="dd">${esc(i.d)}</div>`:''}</div>${(!on && (i.copy||i.stuck)) ? `<div class="body">${i.copy?`<pre>${esc(i.copy)}</pre><button class="btn" data-copy="${i.id}">Copy text</button>`:''}${i.stuck?`<details class="stuck"><summary>If stuck</summary><ul>${i.stuck.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`:''}</div>` : ''}</div>`;
+  }).join('')}</details>`;
+ }).join('');
+ h += `</div><aside><section class="panel"><h3>Status for Claude</h3><p class="hint">Pick one per line, then copy your answers into the chat.</p>`;
+ h += QS.map((q,k) => {
+  const v = S.status['q'+(k+1)];
+  const idx = v ? 'ABCD'.indexOf(v) : -1;
+  return `<div class="q"><div class="qt">${k+1}. ${esc(q[0])}</div><div class="opts" role="group" aria-label="${esc(q[0])}">${'ABCD'.split('').map((L,j)=>`<button data-q="${k+1}" data-v="${L}" aria-pressed="${idx===j}" title="${esc(q[1][j])}">${L}</button>`).join('')}</div><div class="qa">${idx>=0?esc(q[1][idx]):q[1].map((o,j)=>'ABCD'[j]+' '+esc(o)).join(' · ')}</div></div>`;
+ }).join('');
+ h += `<div class="qline">${ansLine?`<code>${esc(ansLine)}</code><button class="btn" data-copyans="1">Copy answers</button>`:`<span class="hint" style="margin:0">${ans.filter(Boolean).length} of 7 answered</span>`}</div></section>`;
+ h += `<section class="panel dates"><h3>Key dates if Day 1 = 4 Jan</h3><ol>${DATES.map(d=>`<li><b>${esc(d[0])}</b><span>${esc(d[1])}</span></li>`).join('')}</ol></section></aside></div>`;
+ h += `<p class="foot">Full detail lives in RESTART-PLAN.md and RUNBOOK.md in the project repo.${canWrite?'':' This view is read-only; ticks stay on this device only.'}</p>`;
+ document.getElementById('app').innerHTML = h;
+}
+
+function docHtml(){
+ const reset = (document.head.querySelector('style') || {}).textContent || ':root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}';
+ const meta = document.querySelector('meta[name="claude:search"]').getAttribute('content');
+ const css = document.getElementById('css').textContent;
+ const js = document.getElementById('main').textContent;
+ const data = JSON.stringify(S).replace(/</g,'\\u003c');
+ return '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>' + reset + '</style></head><body>'
+  + '<title>Takusut Launch Checklist</title>\n<meta name="claude:search" content="' + esc(meta) + '">\n<meta name="claude:viewport-fit-sides" content="cover">\n'
+  + '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">\n'
+  + '<style id="css">' + css + '</style>\n<div class="wrap" id="app"></div>\n'
+  + '<script type="application/json" id="state">' + data + '<\/script>\n<script id="main">' + js + '<\/script></body></html>';
+}
+
+let timer = null;
+function persist(){
+ try { sessionStorage.setItem('tks-pending', JSON.stringify({done:S.done,status:S.status})); } catch(e){}
+ if (!canWrite) return;
+ saveMsg = 'Saving…'; render();
+ clearTimeout(timer);
+ timer = setTimeout(async () => {
+  const art = window.claude && window.claude.use ? await window.claude.use('artifact') : null;
+  if (!art){ saveMsg = 'Saving isn’t available in this view; ticks kept on this device'; render(); return; }
+  const d = new Date();
+  S.saved = d.toLocaleDateString('en-MY',{day:'numeric',month:'short'}) + ' ' + d.toLocaleTimeString('en-MY',{hour:'2-digit',minute:'2-digit'});
+  try { await art.publish(docHtml()); try { sessionStorage.removeItem('tks-pending'); } catch(e){} }
+  catch(err){
+   const c = err && err.code;
+   if (c === 'conflict') return;
+   if (['not_writer','not_granted','not_declared','consent_required','capability_disabled','capability_removed'].includes(c)){ canWrite = false; saveMsg = 'Read-only view'; }
+   else if (c === 'rate_limited'){ saveMsg = 'Saving paused; tick again in a minute'; }
+   else { saveMsg = 'Couldn’t save just now; your next tick retries'; }
+   render();
+  }
+ }, 2500);
+}
+
+let restored = false;
+try {
+ const p = JSON.parse(sessionStorage.getItem('tks-pending') || 'null');
+ if (p && p.done){ for (const k in p.done) if (ALL.some(i=>i.id===k)) S.done[k] = !!p.done[k]; for (const k in (p.status||{})) if (/^q[1-7]$/.test(k) && /^[ABCD]$/.test(p.status[k])) S.status[k] = p.status[k]; restored = JSON.stringify(p) !== JSON.stringify({done:JSON.parse(STATE_EL.textContent).done||{},status:JSON.parse(STATE_EL.textContent).status||{}}); }
+} catch(e){}
+
+async function copyText(t, btn){
+ try { await navigator.clipboard.writeText(t); btn.textContent = 'Copied'; }
+ catch(e){ btn.textContent = 'Select the text above to copy'; }
+ setTimeout(() => { btn.textContent = btn.dataset.copyans ? 'Copy answers' : 'Copy text'; }, 1800);
+}
+
+document.addEventListener('click', e => {
+ const b = e.target.closest('button'); if (!b) return;
+ if (b.dataset.tick){ const id = b.dataset.tick; S.done[id] = !S.done[id]; if (!S.done[id]) delete S.done[id]; openSec = ALL.find(i=>i.id===id).sec.id; persist(); render(); return; }
+ if (b.dataset.q){ S.status['q'+b.dataset.q] = b.dataset.v; persist(); render(); return; }
+ if (b.dataset.copy){ const it = ALL.find(i=>i.id===b.dataset.copy); copyText(it.copy, b); return; }
+ if (b.dataset.copyans){ copyText(QS.map((q,k)=>(k+1)+S.status['q'+(k+1)]).join(' '), b); return; }
+ if (b.dataset.sec){ openSec = b.dataset.sec; render(); document.getElementById(openSec).scrollIntoView({behavior:'smooth',block:'start'}); return; }
+ if (b.dataset.goto){ const it = ALL.find(i=>i.id===b.dataset.goto); openSec = it.sec.id; render(); const el = document.getElementById('i-'+it.id); if (el) el.scrollIntoView({behavior:'smooth',block:'center'}); }
+});
+document.addEventListener('toggle', e => { if (e.target.classList && e.target.classList.contains('sec') && e.target.open) openSec = e.target.id; }, true);
+
+render();
+if (restored) persist();
+}
+</script>
