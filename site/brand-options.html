@@ -1,0 +1,204 @@
+<title>Takusut Brand Options</title>
+<meta name="claude:search" content="A brand picker for a long-hair cat grooming shop: five original logo concepts, seven English and Malay taglines and three colour themes. Tap one of each and a live preview shows the combination as a shop listing image, a profile avatar, a box sticker and an insert card. Like a brand identity board or style tile.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Outfit:wght@500;700&family=DM+Sans:wght@400;600&family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style id="css">
+/* VOICE everyday, a brand review on a phone
+   IDEA a printer's proof sheet: every option shown on the real things it will be printed on
+   PICTURE the live combo proof: listing image, avatar, sticker and insert card in the picked logo, tagline and theme
+   COLOUR neutral paper white and near-black so the options carry all the colour
+   TYPE Figtree 800 + Figtree for the page; each theme brings its own pair
+   LAYOUT laptop: proof left, picks summary right; then logos, taglines, themes as grids. Phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161616);--card:light-dark(#f6f6f4,#202020);--ink:light-dark(#1b1b1b,#efefef);--mute:light-dark(#61615d,#a9a9a4);--line:light-dark(#e3e3df,#333);--sel:light-dark(#1b1b1b,#efefef)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1200px;margin:0 auto;padding-block:24px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
+h2{font-size:26px;letter-spacing:-.01em;margin:44px 0 4px}
+.sub{color:var(--mute);margin:6px 0 20px;max-width:62ch}
+.proof{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.stage{border-radius:18px;padding:18px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;align-items:center}
+.stage .side{display:grid;gap:14px;justify-items:center}
+.sq{aspect-ratio:1;width:100%;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.sq svg,.card6 svg{display:block;width:100%;height:100%}
+.av{width:96px;height:96px;border-radius:50%;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.stk{width:120px;height:120px}
+.card6{aspect-ratio:105/148;width:100%;max-width:200px;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.picks{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.picks h3{margin:0;font-size:18px}
+.row{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 12px;font-size:15px}
+.row b{white-space:nowrap}
+.why{font-size:14px;color:var(--mute);margin:0}
+.line{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto}
+.line code{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:15px}
+.btn{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;font:600 14px Figtree,sans-serif;padding:9px 14px;min-height:42px;cursor:pointer}
+.btn:hover{border-color:var(--ink)}
+.save{font-size:14px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px;margin-top:14px}
+.opt{background:var(--card);border:2px solid transparent;border-radius:16px;padding:14px;text-align:left;color:var(--ink);font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:10px;width:100%}
+.opt:hover{border-color:var(--line)}
+.opt[aria-pressed=true]{border-color:var(--sel)}
+.opt:focus-visible,.btn:focus-visible{outline:3px solid #2f7de1;outline-offset:2px}
+.oh{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.oh b{font-size:17px}
+.rec{font-size:13px;font-weight:600;background:#ffe27a;color:#3a2e00;border-radius:99px;padding:2px 9px;white-space:nowrap}
+.chosen{font-size:13px;font-weight:600;color:var(--bg);background:var(--sel);border-radius:99px;padding:2px 9px;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tile{aspect-ratio:1;border-radius:10px;overflow:hidden;display:grid;place-items:center}
+.tile svg{width:100%;height:100%;display:block}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;font-size:12px;color:var(--mute);text-align:center;margin-top:-4px}
+.desc{font-size:14px;color:var(--mute);margin:0}
+.tg{font-size:20px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+.tgb{font-size:16px}
+.sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.sw div{height:44px;border-radius:8px;border:1px solid rgba(0,0,0,.08)}
+.hx{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;font:12px/1.2 ui-monospace,Menlo,monospace;color:var(--mute);margin-top:-4px}
+.hx span{overflow-wrap:anywhere}
+.mock{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:10px;align-items:end}
+.cr{font-size:13px;color:var(--mute)}
+.foot{color:var(--mute);font-size:14px;margin-top:28px}
+@media(max-width:880px){.proof{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.stage{grid-template-columns:minmax(0,1fr)}.stage .side{grid-template-columns:repeat(3,minmax(0,1fr));align-items:center}.av{width:72px;height:72px}.stk{width:84px;height:84px}}
+</style>
+<div class="wrap" id="app"></div>
+<script type="application/json" id="state">{"logo":null,"tag":null,"theme":null,"saved":""}</script>
+<script id="main">
+{
+let S; try { S = JSON.parse(document.getElementById('state').textContent); } catch(e){ S = {logo:null,tag:null,theme:null,saved:''}; }
+const REC = {logo:1, tag:1, theme:'A'};
+
+const THEMES = {
+ A:{name:'Oat & Ginger', bg:'#F6F1EA', ink:'#2E2A26', acc:'#A9552C', on:'#FFFFFF', soft:'#E8DCCB', hi:'#F2B66D', head:'Figtree', hw:800, body:'Figtree', note:'Warm cream and ginger, the colours of real cat fur. Calm and premium; real fur photos look natural on it. Matches the Canva briefs already written, so nothing needs redoing.'},
+ B:{name:'Mint Clinic', bg:'#F2F8F5', ink:'#10342B', acc:'#3DBB8C', on:'#10342B', soft:'#DCEFE6', hi:'#FFD166', head:'Outfit', hw:700, body:'DM Sans', note:'Clean, fresh, “groomer’s table”. Reads hygienic and modern. Stands apart from the warm beige most grooming listings use, but feels less cosy.'},
+ C:{name:'Plum Pop', bg:'#FFF4F0', ink:'#2B1B3D', acc:'#FF6B57', on:'#2B1B3D', soft:'#F6D9E6', hi:'#FFC94A', head:'Baloo 2', hw:800, body:'Nunito', note:'Loud and playful, built for the TikTok feed. Grabs attention in a thumbnail, but looks cheaper next to an RM39.90 price.'}
+};
+const TAGS = [
+ {en:'No more tangles.', bm:'Tak kusut lagi.', note:'The name explained in three words. Strongest for BM buyers; already in the bio and listings.'},
+ {en:'Brush. Comb. Finish.', bm:'Sikat. Sisir. Siap.', note:'Sells the 3-step kit; the BM has a nice repeat of “si-”.'},
+ {en:'Made for long-hair cats.', bm:'Khas untuk kucing bulu panjang.', note:'Clear about who it’s for, but plain.'},
+ {en:'Smooth fur, happy cat.', bm:'Bulu licin, kucing happy.', note:'Casual Malaysian mix, very TikTok. Less premium.'},
+ {en:'Less fur on the sofa.', bm:'Kurang bulu atas sofa.', note:'Sells the owner’s pain (shedding). Good ad hook, weak as a brand line.'},
+ {en:'Detangle in 3 steps.', bm:'Leraikan kusut dalam 3 langkah.', note:'Specific and true, a bit long for the sticker.'},
+ {en:'Soft coat, no knots.', bm:'Bulu lembut, tak bersimpul.', note:'Pretty, but “simpul” is less common than “kusut” in everyday speech.'}
+];
+// Logo marks, drawn in a 100x100 box. c = {ink, acc, bg}
+function wave(){ const ys=[30,43,56,69]; return ys.map(y=>{ let d=`M10 ${y}`; for(let x=10;x<=52;x+=2){ const a=7*(1-(x-10)/42); d+=` L${x} ${(y+a*Math.sin((x-10)/3.2)).toFixed(1)}`; } return d+` L90 ${y}`; }); }
+const MARKS = {
+ 1:c=>wave().map((d,i)=>`<path d="${d}" fill="none" stroke="${i===1?c.acc:c.ink}" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>`).join(''),
+ 2:c=>`<rect x="14" y="16" width="72" height="16" rx="5" fill="${c.ink}"/><rect x="42" y="30" width="16" height="56" rx="5" fill="${c.ink}"/>${[18,26,34,62,70,78].map(x=>`<rect x="${x}" y="30" width="4.5" height="16" rx="2.2" fill="${c.acc}"/>`).join('')}`,
+ 3:c=>`<path d="M8 68 C28 68 38 22 58 22 C78 22 78 54 58 54 C42 54 44 36 64 38 L92 38" fill="none" stroke="${c.ink}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="92" cy="38" r="5" fill="${c.acc}"/>`,
+ 4:c=>`<path d="M18 62 V36 L24 12 L42 27 H58 L76 12 L82 36 V62 Z" fill="${c.ink}" stroke="${c.ink}" stroke-width="4" stroke-linejoin="round"/><path d="M34 42 q5 -5 10 0 M56 42 q5 -5 10 0" fill="none" stroke="${c.bg}" stroke-width="3.5" stroke-linecap="round"/><path d="M47 50 h6 l-3 3 z" fill="${c.acc}"/>${[20,28,36,44,52,60,68,76].map(x=>`<rect x="${x}" y="60" width="4" height="22" rx="2" fill="${c.ink}"/>`).join('')}`,
+ 5:c=>`<circle cx="50" cy="50" r="46" fill="${c.bg}" stroke="${c.ink}" stroke-width="3"/><circle cx="50" cy="50" r="31" fill="none" stroke="${c.ink}" stroke-width="1.5"/><defs><path id="ring" d="M50 50 m-35.5 0 a35.5 35.5 0 1 1 71 0 a35.5 35.5 0 1 1 -71 0"/></defs><text font-size="8" font-weight="800" textLength="218" lengthAdjust="spacing" fill="${c.ink}" font-family="${c.head}"><textPath href="#ring">TAK KUSUT LAGI • TAKUSUT •</textPath></text><g transform="translate(28 28) scale(.44)">${wave().map((d,i)=>`<path d="${d}" fill="none" stroke="${i===1?c.acc:c.ink}" stroke-width="8" stroke-linecap="round"/>`).join('')}</g>`
+};
+const LOGOS = [
+ {n:1, name:'Smoothed lines', desc:'Four strands of fur that start tangled and come out straight, one in the accent colour. The promise in one picture; still clear at avatar size.'},
+ {n:2, name:'Comb T', desc:'A “T” whose crossbar is a comb. A strong monogram for the avatar and sticker; says “tool” more than “cat”.'},
+ {n:3, name:'Untangled loop', desc:'One line with a knot that pulls out straight. Elegant and calm; thin at very small sizes.'},
+ {n:4, name:'Comb cat', desc:'A sleepy cat face whose chin becomes comb teeth. The friendliest; most “pet shop”.'},
+ {n:5, name:'Round seal', desc:'A stamp with the name and tagline around the smoothed-lines mark. Made for the box sticker; too detailed as an avatar.'}
+];
+
+const esc = v => String(v).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const T = () => THEMES[S.theme || REC.theme];
+const TG = () => TAGS[(S.tag || REC.tag) - 1];
+const LG = () => S.logo || REC.logo;
+function cfg(th, dark){ return dark ? {ink:th.bg, acc:th.hi, bg:th.ink, head:th.head} : {ink:th.ink, acc:th.acc, bg:th.bg, head:th.head}; }
+function mark(n, c){ return MARKS[n](c); }
+// horizontal lockup in a 300x100 box
+function lockup(n, th, dark, x=0, y=0, s=1){
+ const c = cfg(th, dark);
+ if (n === 5) return `<g transform="translate(${x+100*s} ${y}) scale(${s})">${mark(5,c)}</g>`;
+ return `<g transform="translate(${x} ${y}) scale(${s})">${mark(n,c)}<text x="108" y="64" font-family="${th.head}" font-weight="${th.hw}" font-size="35" letter-spacing="1" fill="${c.ink}">TAKUSUT</text></g>`;
+}
+function tileLight(n, th){ return `<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="${th.bg}"/><g transform="translate(14 14) scale(.72)">${mark(n,cfg(th))}</g></svg>`; }
+function tileDark(n, th){ return `<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="${th.ink}"/><g transform="translate(14 14) scale(.72)">${mark(n,cfg(th,true))}</g></svg>`; }
+function avatar(n, th){ const c = {ink:th.on, acc:th.on===th.ink?th.bg:th.hi, bg:th.acc, head:th.head}; return `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="${th.acc}"/><g transform="translate(20 20) scale(.6)">${n===5?mark(1,c):mark(n,c)}</g></svg>`; }
+function sticker(n, th, tg){
+ if (n === 5) return `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="49" fill="#fff"/>${mark(5,{ink:th.ink,acc:th.acc,bg:'#fff',head:th.head})}</svg>`;
+ return `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="49" fill="#fff" stroke="${th.soft}" stroke-width="1.5"/><g transform="translate(32 14) scale(.36)">${mark(n,{ink:th.ink,acc:th.acc,bg:'#fff'})}</g><text x="50" y="64" text-anchor="middle" font-family="${th.head}" font-weight="${th.hw}" font-size="13" letter-spacing=".5" fill="${th.ink}">TAKUSUT</text><text x="50" y="76" text-anchor="middle" font-family="${th.body}" font-size="6.2" fill="${th.ink}">${esc(tg.bm)}</text></svg>`;
+}
+function kit(th){
+ const pins = []; for (let i=0;i<7;i++) for (let j=0;j<5;j++) pins.push(`<circle cx="${92+i*9}" cy="${168+j*9}" r="2" fill="${th.ink}" opacity=".55"/>`);
+ return `<g><rect x="78" y="150" width="92" height="64" rx="22" fill="${th.acc}"/><rect x="84" y="158" width="80" height="48" rx="16" fill="${th.soft}"/>${pins.join('')}<rect x="114" y="212" width="20" height="84" rx="9" fill="${th.acc}"/><circle cx="124" cy="190" r="0" fill="none"/>
+ <g transform="rotate(-8 240 220)"><rect x="186" y="170" width="120" height="16" rx="4" fill="#c7c9cc"/>${Array.from({length:22},(_,i)=>`<rect x="${190+i*5.2}" y="186" width="2.4" height="${i<11?34:28}" rx="1" fill="#aeb1b5"/>`).join('')}</g>
+ <g transform="rotate(10 250 290)"><rect x="214" y="266" width="70" height="12" rx="3" fill="#c7c9cc"/>${Array.from({length:16},(_,i)=>`<rect x="${217+i*4.1}" y="278" width="1.8" height="18" rx=".9" fill="#aeb1b5"/>`).join('')}</g></g>`;
+}
+function listing(n, th, tg){
+ return `<svg viewBox="0 0 400 400"><rect width="400" height="400" fill="${th.bg}"/><ellipse cx="200" cy="300" rx="150" ry="18" fill="${th.soft}"/>${lockup(n, th, false, 20, 18, .5)}
+ <text x="380" y="44" text-anchor="end" font-family="${th.body}" font-size="13" fill="${th.ink}" opacity=".8">For long-hair cats</text>${kit(th)}
+ <rect x="0" y="336" width="400" height="64" fill="${th.ink}"/><text x="24" y="366" font-family="${th.head}" font-weight="${th.hw}" font-size="22" fill="${th.bg}">3-Step Long-Hair Kit</text><text x="24" y="387" font-family="${th.body}" font-size="13" fill="${th.bg}" opacity=".85">${esc(tg.en)} · ${esc(tg.bm)}</text></svg>`;
+}
+function insert(n, th, tg){
+ const q=[]; let s=7; for(let i=0;i<9;i++) for(let j=0;j<9;j++){ s=s*16807%2147483647; if(s%3===0||((i<3||i>5)&&(j<3)&&!(i>5&&j<3))) q.push(`<rect x="${70+i*4}" y="${222+j*4}" width="4" height="4" fill="${th.ink}"/>`); }
+ return `<svg viewBox="0 0 210 296"><rect width="210" height="296" fill="${th.bg}"/><rect width="210" height="8" fill="${th.acc}"/>${lockup(n, th, false, 18, 24, .42)}
+ <text x="18" y="96" font-family="${th.head}" font-weight="${th.hw}" font-size="17" fill="${th.ink}">Terima kasih!</text><text x="18" y="112" font-family="${th.body}" font-size="8.5" fill="${th.ink}">${esc(tg.en)} ${esc(tg.bm)}</text>
+ ${['Brush · Sikat','Comb · Sisir','Finish · Siap'].map((t,i)=>`<circle cx="26" cy="${138+i*24}" r="8" fill="${th.acc}"/><text x="26" y="${141+i*24}" text-anchor="middle" font-family="${th.head}" font-weight="700" font-size="9" fill="${th.on}">${i+1}</text><text x="40" y="${141+i*24}" font-family="${th.body}" font-size="10" fill="${th.ink}">${t}</text>`).join('')}
+ <rect x="66" y="218" width="44" height="44" fill="#fff"/>${q.join('')}<text x="118" y="236" font-family="${th.body}" font-size="7.5" fill="${th.ink}">Grooming guide</text><text x="118" y="247" font-family="${th.body}" font-size="7.5" fill="${th.ink}">takusut.com/guide</text></svg>`;
+}
+function lum(h){ const r=[1,3,5].map(i=>{ const v=parseInt(h.substr(i,2),16)/255; return v<=.03928?v/12.92:((v+.055)/1.055)**2.4; }); return .2126*r[0]+.7152*r[1]+.0722*r[2]; }
+function ratio(a,b){ const x=[lum(a),lum(b)].sort((p,q)=>p-q); return ((x[1]+.05)/(x[0]+.05)).toFixed(1); }
+
+let saveMsg = '', canWrite = true;
+function render(){
+ const th = T(), tg = TG(), n = LG();
+ const picked = S.logo && S.tag && S.theme;
+ const line = `Logo ${n} · Tagline ${S.tag||REC.tag} · Theme ${S.theme||REC.theme}`;
+ let h = `<h1>Takusut brand options</h1><p class="sub">Tap one logo, one tagline and one theme. The proof below redraws in your picks; until you choose, it shows Claude’s picks.</p>`;
+ h += `<section class="proof"><div class="stage" style="background:${th.soft}"><div class="sq">${listing(n, th, tg)}</div><div class="side"><div class="av" title="TikTok avatar">${avatar(n, th)}</div><div class="stk" title="5 cm sticker">${sticker(n, th, tg)}</div><div class="card6" title="A6 insert card">${insert(n, th, tg)}</div></div></div>`;
+ h += `<div class="picks"><h3>${picked ? 'Your picks' : 'Claude’s picks (tap to change)'}</h3>`;
+ h += `<div class="row"><b>Logo ${n}</b><span>${esc(LOGOS[n-1].name)}</span><b>Tagline ${S.tag||REC.tag}</b><span>${esc(tg.bm)} / ${esc(tg.en)}</span><b>Theme ${S.theme||REC.theme}</b><span>${esc(th.name)}</span></div>`;
+ h += `<p class="why"><b>Why Claude picks these:</b> Logo 1 shows the promise (tangled to smooth) and stays readable as a tiny avatar. Tagline 1 is the name explained, and “kusut” is the word buyers search. Theme A uses fur colours, suits an RM39.90 kit, and matches the listing briefs already written.</p>`;
+ h += `<div class="line"><code>${esc(line)}</code><button class="btn" data-copy="1">Copy my picks</button><button class="btn" data-reset="1">Reset</button></div><div class="save" aria-live="polite">${esc(saveMsg || (S.saved ? 'Saved ' + S.saved : 'Picks save on this page'))}</div></div></section>`;
+
+ h += `<h2>1 · Logo</h2><p class="sub" style="margin-bottom:0">Each shown on light, on dark, as the round TikTok avatar and on the 5 cm sticker, in the theme you’ve picked.</p><div class="grid">`;
+ h += LOGOS.map(L => `<button class="opt" data-logo="${L.n}" aria-pressed="${S.logo===L.n}"><div class="oh"><b>${L.n} · ${esc(L.name)}</b>${S.logo===L.n?'<span class="chosen">Picked</span>':L.n===REC.logo?'<span class="rec">Claude’s pick</span>':''}</div><svg viewBox="0 0 300 100" style="width:100%;height:auto;background:${th.bg};border-radius:10px">${lockup(L.n, th, false, L.n===5?0:8, 0, 1)}</svg><div class="tiles"><div class="tile">${tileLight(L.n, th)}</div><div class="tile">${tileDark(L.n, th)}</div><div class="tile" style="background:transparent">${avatar(L.n, th)}</div><div class="tile" style="background:${th.soft}">${sticker(L.n, th, tg)}</div></div><div class="tl"><span>Light</span><span>Dark</span><span>Avatar</span><span>Sticker</span></div><p class="desc">${esc(L.desc)}</p></button>`).join('');
+ h += `</div><h2>2 · Tagline</h2><p class="sub" style="margin-bottom:0">BM leads on the sticker and in the bio; English goes on the listing image.</p><div class="grid">`;
+ h += TAGS.map((t,i) => `<button class="opt" data-tag="${i+1}" aria-pressed="${S.tag===i+1}"><div class="oh"><b>Tagline ${i+1}</b>${S.tag===i+1?'<span class="chosen">Picked</span>':i+1===REC.tag?'<span class="rec">Claude’s pick</span>':''}</div><div class="tg">${esc(t.bm)}</div><div class="tgb">${esc(t.en)}</div><p class="desc">${esc(t.note)}</p></button>`).join('');
+ h += `</div><h2>3 · Brand theme</h2><p class="sub" style="margin-bottom:0">Five colours each: background, text, accent, soft fill, highlight. Contrast is measured; 4.5 or more passes for normal text.</p><div class="grid">`;
+ h += Object.entries(THEMES).map(([k,t]) => `<button class="opt" data-theme-pick="${k}" aria-pressed="${S.theme===k}"><div class="oh"><b>Theme ${k} · ${esc(t.name)}</b>${S.theme===k?'<span class="chosen">Picked</span>':k===REC.theme?'<span class="rec">Claude’s pick</span>':''}</div><div class="sw">${[t.bg,t.ink,t.acc,t.soft,t.hi].map(c=>`<div style="background:${c}"></div>`).join('')}</div><div class="hx">${[t.bg,t.ink,t.acc,t.soft,t.hi].map(c=>`<span>${c}</span>`).join('')}</div><div style="font-family:'${t.head}';font-weight:${t.hw};font-size:22px;line-height:1.1">${esc(t.head)} for headings</div><div style="font-family:'${t.body}';font-size:15px">${esc(t.body)} for body text and listing copy.</div><div class="mock"><div class="sq">${listing(n, t, tg)}</div><div class="card6">${insert(n, t, tg)}</div></div><div class="cr">Text on background ${ratio(t.ink,t.bg)}:1 · button text on accent ${ratio(t.on,t.acc)}:1</div><p class="desc">${esc(t.note)}</p></button>`).join('');
+ h += `</div><p class="foot">All marks are drawn from scratch for Takusut and checked against the big pet grooming brands for look-alikes. Once you pick, Claude makes the final logo files (avatar, sticker, header) and updates the Canva steps.${canWrite?'':' This view is read-only; picks aren’t saved.'}</p>`;
+ document.getElementById('app').innerHTML = h;
+}
+
+function docHtml(){
+ const reset = (document.head.querySelector('style') || {}).textContent || ':root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}';
+ const meta = document.querySelector('meta[name="claude:search"]').getAttribute('content');
+ const fonts = document.querySelector('link[rel=stylesheet]').getAttribute('href');
+ return '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>' + reset + '</style></head><body>'
+  + '<title>Takusut Brand Options</title>\n<meta name="claude:search" content="' + esc(meta) + '">\n<meta name="claude:viewport-fit-sides" content="cover">\n<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="' + esc(fonts) + '" rel="stylesheet">\n'
+  + '<style id="css">' + document.getElementById('css').textContent + '</style>\n<div class="wrap" id="app"></div>\n<script type="application/json" id="state">' + JSON.stringify(S).replace(/</g,'\\u003c') + '<\/script>\n<script id="main">' + document.getElementById('main').textContent + '<\/script></body></html>';
+}
+let timer = null;
+function persist(){
+ try { sessionStorage.setItem('tks-brand', JSON.stringify({logo:S.logo,tag:S.tag,theme:S.theme})); } catch(e){}
+ if (!canWrite) return;
+ saveMsg = 'Saving…'; clearTimeout(timer);
+ timer = setTimeout(async () => {
+  const art = window.claude && window.claude.use ? await window.claude.use('artifact') : null;
+  if (!art){ saveMsg = 'Saving isn’t available in this view'; render(); return; }
+  const d = new Date(); S.saved = d.toLocaleDateString('en-MY',{day:'numeric',month:'short'}) + ' ' + d.toLocaleTimeString('en-MY',{hour:'2-digit',minute:'2-digit'});
+  try { await art.publish(docHtml()); try { sessionStorage.removeItem('tks-brand'); } catch(e){} }
+  catch(err){ const c = err && err.code; if (c === 'conflict') return;
+   if (['not_writer','not_granted','not_declared','consent_required','capability_disabled','capability_removed'].includes(c)){ canWrite = false; saveMsg = 'Read-only view'; }
+   else saveMsg = c === 'rate_limited' ? 'Saving paused; pick again in a minute' : 'Couldn’t save just now; your next pick retries';
+   render(); }
+ }, 2000);
+}
+try { const p = JSON.parse(sessionStorage.getItem('tks-brand') || 'null');
+ if (p){ if ([1,2,3,4,5].includes(p.logo)) S.logo = p.logo; if (p.tag>=1 && p.tag<=TAGS.length) S.tag = p.tag; if (THEMES[p.theme]) S.theme = p.theme; } } catch(e){}
+if (![1,2,3,4,5].includes(S.logo)) S.logo = null; if (!(S.tag>=1 && S.tag<=TAGS.length)) S.tag = null; if (!THEMES[S.theme]) S.theme = null;
+
+document.addEventListener('click', async e => {
+ const b = e.target.closest('button'); if (!b) return;
+ if (b.dataset.logo){ S.logo = +b.dataset.logo; persist(); render(); }
+ else if (b.dataset.tag){ S.tag = +b.dataset.tag; persist(); render(); }
+ else if (b.dataset.themePick){ S.theme = b.dataset.themePick; persist(); render(); }
+ else if (b.dataset.reset){ S.logo = S.tag = S.theme = null; persist(); render(); }
+ else if (b.dataset.copy){ const t = `Logo ${LG()} · Tagline ${S.tag||REC.tag} · Theme ${S.theme||REC.theme}`; try { await navigator.clipboard.writeText(t); b.textContent = 'Copied'; } catch(err){ b.textContent = 'Select the line to copy'; } setTimeout(()=>{ b.textContent = 'Copy my picks'; }, 1800); }
+});
+render();
+}
+</script>
