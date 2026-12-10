@@ -1,0 +1,46 @@
+# Handoff: state of the project (written 10 Dec 2026, last confirmed progress 13 Nov 2026)
+
+Read this right after `CLAUDE.md`. It tells a new Claude session where things stand.
+
+## Where everything lives
+- `CLAUDE.md`: operating brief (role, constraints, plan, rules)
+- `RUNBOOK.md`: **the A-to-Z plan Haris follows.** Parts 0–8, with 📤 checkpoints where Haris reports back
+- `decisions/00-decisions-log.md` + `decisions/01–11`: every decision with reasoning, sources and steps
+- `research/`: item-1 validation data (`01-product-validation-template.xlsx/.csv`), supplier quote template
+- `dashboard/`: Cloudflare Worker + D1 ops dashboard (built and tested locally; deploy steps in `README.md`). Thresholds in `dashboard/config/rules.json`
+- `site/guide/`: public grooming guide for takusut.com/guide
+- `data/seed/`: dashboard backups; slash commands read the newest one
+- `.claude/commands/`: `/daily` `/weekly` `/gate` `/reorder` `/decide`
+
+## Decided (13 Nov)
+- **Hero:** long-hair self-cleaning slicker, sold as the **3-Step Kit** (slicker + two-sided comb + face comb). The fur roller was dropped. One listing with 3 variations: Kit RM39.90 / 2-Cat Kit RM54.90 / Brush only RM24.90.
+- **Brand: TAKUSUT. CONFIRMED.** MyIPO, TikTok, Shopee, Lazada and TikTok Shop searches all clear. Still unconfirmed: whether the MyIPO search covered `KUSUT` and `TAKU` too.
+- **Unit economics risk:** the TikTok pet-grooming commission may be **16.74%** after 31 Oct (inferred). That gives **RM8.48/kit**, which fails the RM10 rule; at 11.88% it is RM10.42. Haris must screenshot the Seller Center rate card (RUNBOOK Part 6, Thu 19). GMV Max floor is 2.6 until that is confirmed.
+- **First stock:** 120 kits by air via 1688 + a Malaysian forwarder (about RM1,780). Last pre-CNY sea order must be paid by **8 Jan 2027**.
+- **Spending choices made by Haris:** MyIPO trademark after the Day-45 gate only. takusut.com bought.
+
+## Done by Haris (confirmed in chat up to 13 Nov)
+- ✅ Brand availability checks
+- ✅ takusut.com bought on Cloudflare (USD 11.17/yr)
+- ✅ hello@takusut.com → takusut Gmail via Cloudflare Email Routing, tested
+- ⛔ TikTok + Instagram sign-up **blocked by phone verification** → fix: a business prepaid SIM (RUNBOOK Part 0.1)
+
+## Unknown: ask Haris first
+Nothing has been reported since 13 Nov, and today is 10 Dec. Planned Day 1 was 26 Nov, but it moves with stock arrival. **Ask for a status update** before giving any advice:
+1. Business SIM bought? TikTok / IG / FB accounts created?
+2. TikTok Shop and Shopee: applied / approved / rejected?
+3. Suppliers ordered? Stock arrived? QC result?
+4. Dashboard deployed? Any backup in `data/seed/` newer than 2026-11-13?
+5. Listings live? Actual Day 1 date? Orders, creators and samples so far?
+6. Commission rate-card screenshots taken?
+7. Item-1 snapshot 2 done (`sold_snapshot2` + `rating_count` in the research sheet)?
+
+Then:
+- recompute gate dates from the real Day 1
+- check whether 12.12 (10–12 Dec) and the 8 Jan sea-order cut-off are still achievable
+- continue from the first unfinished RUNBOOK step
+
+## Working style Haris asked for
+- One complete, detailed plan with "if stuck" fixes. **Avoid back-and-forth**; anticipate blockers.
+- Decide; only ask (A–D, recommended first) for unrecoverable spend, account risk, or legal/tax.
+- Haris uploads files to GitHub (web upload) or pastes in chat. Uploads sometimes arrive as `name (1).xlsx`; merge them into the canonical file.

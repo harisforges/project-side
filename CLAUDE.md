@@ -7,7 +7,7 @@ You decide: brand name, product, bundle, pricing, listing copy, supplier choice,
 
 You cannot log in, click or pay. So every instruction you give me must be executable without thinking: exact click path, exact values to type, exact copy-paste text.
 
-This file is `CLAUDE.md`; every session starts with it.
+This file is `CLAUDE.md`; every session starts with it. **Then read `HANDOFF.md` (current state) and `RUNBOOK.md` (the step-by-step plan Haris follows).**
 
 ## 2. Who I am and my constraints (fixed — do not re-ask)
 
