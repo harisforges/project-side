@@ -48,3 +48,6 @@ Then:
 
 ## 10 Dec session
 - Status questions sent to Haris; answers pending. Once they arrive: update `RESTART-PLAN.md` dates, set `last_sea_order_before_cny` in `dashboard/config/rules.json` to match decision 5 there, and log the 10 Dec decisions in `decisions/00-decisions-log.md`.
+
+## Update 10 Dec (later)
+- Haris: **restart the plan from scratch, starting around 28 Dec 2026.** RESTART-PLAN.md dates (Day 1 = 4 Jan) are superseded. A scheduled message fires 28 Dec 09:00 MYT to re-plan from Part 0.
