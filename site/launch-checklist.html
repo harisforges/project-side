@@ -1,5 +1,5 @@
 <title>Takusut Launch Checklist</title>
-<meta name="claude:search" content="A launch checklist for a cat grooming shop, from buying a business SIM to going live on TikTok Shop and Shopee. Tick off each step, copy the exact messages to paste, open the if-stuck fixes, and answer seven status questions. Looks like a packing-table job card with a progress strip and a big next-up card. Also known as a to-do list, runbook or launch tracker.">
+<meta name="claude:search" content="A launch checklist for a cat grooming shop styled in its oat-and-ginger brand with a cat-comb logo, from buying a business SIM to going live on TikTok Shop and Shopee. Tick off each step, copy the exact messages to paste, open the if-stuck fixes, and answer seven status questions. Looks like a packing-table job card with a progress strip and a big next-up card. Also known as a to-do list, runbook or launch tracker.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
@@ -7,10 +7,10 @@
 /* VOICE everyday work tool, read at a packing table on a phone
    IDEA a job card clipped to the packing table: one next task, big, then the ticket list
    PICTURE the next-up card over a 9-stage progress strip that fills as boxes are ticked
-   COLOUR brand cream ground #F6F1EA, brand ink #2E2A26, ginger #C8641E for "send Claude", green #2F7D4F for done
+   COLOUR Takusut Oat & Ginger: oat #F6F1EA, ink #2E2A26, ginger #A9552C (ticks, send-Claude), sand #E8DCCB, honey #F2B66D (progress)
    TYPE Figtree 800 display + Figtree text
    LAYOUT laptop: title row, next-up card + status column side by side, list below; phone: stacked */
-:root{color-scheme:light dark;--bg:light-dark(#F6F1EA,#1d1a17);--card:light-dark(#fffdf9,#27231f);--ink:light-dark(#2E2A26,#f1ebe2);--mute:light-dark(#6b6259,#b3a99d);--line:light-dark(#e2d8cb,#3a342e);--ginger:light-dark(#b4571a,#f0975a);--gingerbg:light-dark(#fbe9dc,#3b2618);--ok:light-dark(#2F7D4F,#6cc28f);--okbg:light-dark(#e3f1e7,#1f3328);--hero:light-dark(#2E2A26,#0f0d0b);--heroink:#F6F1EA}
+:root{color-scheme:light dark;--bg:light-dark(#F6F1EA,#1d1a17);--card:light-dark(#fffdf9,#27231f);--ink:light-dark(#2E2A26,#f1ebe2);--mute:light-dark(#6b6259,#b3a99d);--line:light-dark(#e2d8cb,#3a342e);--ginger:light-dark(#A9552C,#E8956A);--gingerbg:light-dark(#F3E4D6,#3a2519);--ok:light-dark(#A9552C,#E8956A);--okbg:light-dark(#F3E4D6,#3a2519);--sand:light-dark(#E8DCCB,#3a342e);--hero:light-dark(#2E2A26,#0f0d0b);--heroink:#F6F1EA;--honey:#F2B66D}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -30,7 +30,7 @@ h1{font-size:clamp(30px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
 .hero button.big:hover{background:#fff}
 .strip{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;margin-top:20px}
 .seg{height:10px;border-radius:5px;background:rgba(246,241,234,.18);overflow:hidden;cursor:pointer;border:0;padding:0}
-.seg i{display:block;height:100%;background:#8fd3a8}
+.seg i{display:block;height:100%;background:var(--honey)}
 .seg.cur{outline:2px solid #F6F1EA;outline-offset:2px}
 .stripl{display:flex;justify-content:space-between;font-size:13px;opacity:.75;margin-top:8px;gap:8px}
 .count{font-size:clamp(40px,6vw,60px);font-weight:800;line-height:1;letter-spacing:-.03em}
@@ -65,6 +65,17 @@ h1{font-size:clamp(30px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
 .cb{width:32px;height:32px;margin:2px 0 0 4px;border:2px solid var(--ink);border-radius:9px;background:transparent;cursor:pointer;display:grid;place-items:center;padding:0}
 .cb svg{opacity:0}
 .item.on .cb{background:var(--ok);border-color:var(--ok)}
+.item.on .cb svg path{stroke:light-dark(#fff,#1d1a17)}
+.brandrow{display:flex;align-items:center;gap:14px}
+.brandrow svg{flex:none;width:56px;height:56px}
+.hero{position:relative;overflow:hidden}
+.hero .wm{position:absolute;right:16px;top:16px;width:84px;height:84px;opacity:.16;pointer-events:none}
+.hero h2,.hero p{padding-right:96px}
+@media(max-width:600px){.hero .wm{display:none}.hero h2,.hero p{padding-right:0}}
+.hero>*:not(.wm){position:relative}
+.files{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.files a{font-size:14px;font-weight:600;color:var(--ginger);border:1px solid var(--line);border-radius:99px;padding:6px 12px;text-decoration:none;background:var(--bg)}
+.files a:hover{border-color:var(--ginger)}
 .item.on .cb svg{opacity:1}
 .item.on .it{text-decoration:line-through;color:var(--mute)}
 .it{font-weight:600;font-size:17px;line-height:1.35}
@@ -82,7 +93,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px 
 @media(max-width:600px){.item{padding:12px 14px;grid-template-columns:40px minmax(0,1fr)}.sec>summary{padding:14px}.hero{padding:18px}}
 </style>
 <div class="wrap" id="app"></div>
-<script type="application/json" id="state">{"done":{},"status":{},"saved":""}</script>
+<script type="application/json" id="state">{"done":{},"status":{"q7":"A"},"saved":"11 Dec 02:51 AM"}</script>
 <script id="main">
 {
 const STATE_EL = document.getElementById('state');
@@ -99,16 +110,17 @@ const SECTIONS = [
   {id:'bank', t:'Bank proof: account name and number', d:'Best: an account in the SSM business name. Otherwise a personal account in exactly your IC/SSM name. A statement or app screenshot is fine.'},
   {id:'card', t:'Turn ON overseas and online card payments', d:'Bank app → Card settings → Overseas / online transactions → ON. Most declined 1688 and Cloudflare payments come from this being off.'},
   {id:'addr', t:'Write your address in standard format', d:'Example: No 12, Jalan ABC 3/4, Taman XYZ, 47300 Petaling Jaya, Selangor.'},
+  {id:'brand', t:'Save the brand files to your phone and PC', d:'Logo 4 Comb cat · “Tak kusut lagi.” · Oat & Ginger. On GitHub, open each file → Download raw file. You need the avatar for every profile photo, the header for banners and the sticker file for the printer. Full rules in decisions/12-brand-identity.md.', files:['takusut-avatar.png','takusut-header.png','takusut-logo.png','takusut-sticker-5cm.svg'], stuck:['GitHub asks you to log in → use your GitHub account; the repo is private.','On the phone the file opens instead of downloading → long-press the image → Save image.']},
   {id:'pw', t:'Password manager or notebook ready', d:'You’ll create about 10 accounts. Note the account, login email, phone and password for each. Never reuse EcomForges passwords.'}
  ]},
  {id:'s1', short:'Fri 11', title:'Social accounts', when:'Fri 11 Dec · about 30 min', items:[
-  {id:'tt', t:'TikTok @takusut', d:'Log out of your personal TikTok first → Sign up → Use phone → business SIM → 6-digit code → username takusut (fallback takusut.my) → Edit profile: name Takusut + bio below → Settings → Account → Switch to Business Account → category Pet → Account → Email → add the takusut Gmail. Don’t post yet.', copy:'Long-hair cat grooming. Tak kusut lagi.\nBrush → Comb → Finish 🐾 For Persian, Maine Coon & long-hair cats.', stuck:['Can’t verify the new number → sign up with the takusut Gmail instead and add the phone later (Settings → Account → Phone).','Use mobile data, not Wi-Fi, and switch any VPN off.','“Verify you’re human” keeps repeating → close the app fully and retry on mobile data; still failing → wait 1 hour.','“Too many attempts” → stop for 24 hours. Don’t create a second account in the meantime.','“Number already registered” → Forgot password via SMS; that old account becomes yours; rename it to takusut.','Can’t switch to Business → new accounts sometimes wait 24–48 h. Do it tomorrow.']},
-  {id:'ig', t:'Instagram @takusut (1 hour after TikTok)', d:'Add account → Create new account → business SIM → username takusut → Settings → Account type and tools → Switch to professional → Business → Pet Supplies. Same bio as TikTok. Accounts Centre → Contact info → add the takusut Gmail.', stuck:['Asked for a selfie video → do it; it’s only used for verification.','Same phone fixes as TikTok.']},
-  {id:'fb', t:'Facebook Page “Takusut”', d:'On your personal Facebook (PC): ☰ → Pages → Create new Page → name Takusut, category Pet Supplies → Create. Then Page → Settings → Linked accounts → Instagram → Connect @takusut. Nobody sees which personal account owns the Page.'}
+  {id:'tt', t:'TikTok @takusut', d:'Log out of your personal TikTok first → Sign up → Use phone → business SIM → 6-digit code → username takusut (fallback takusut.my) → Edit profile: name Takusut + bio below → Settings → Account → Switch to Business Account → category Pet → Account → Email → add the takusut Gmail → Edit profile → Change photo → takusut-avatar.png. Don’t post yet.', files:['takusut-avatar.png'], copy:'Long-hair cat grooming. Tak kusut lagi.\nBrush → Comb → Finish 🐾 For Persian, Maine Coon & long-hair cats.', stuck:['Can’t verify the new number → sign up with the takusut Gmail instead and add the phone later (Settings → Account → Phone).','Use mobile data, not Wi-Fi, and switch any VPN off.','“Verify you’re human” keeps repeating → close the app fully and retry on mobile data; still failing → wait 1 hour.','“Too many attempts” → stop for 24 hours. Don’t create a second account in the meantime.','“Number already registered” → Forgot password via SMS; that old account becomes yours; rename it to takusut.','Can’t switch to Business → new accounts sometimes wait 24–48 h. Do it tomorrow.']},
+  {id:'ig', t:'Instagram @takusut (1 hour after TikTok)', d:'Add account → Create new account → business SIM → username takusut → Settings → Account type and tools → Switch to professional → Business → Pet Supplies. Same bio as TikTok. Profile photo: takusut-avatar.png. Accounts Centre → Contact info → add the takusut Gmail.', files:['takusut-avatar.png'], stuck:['Asked for a selfie video → do it; it’s only used for verification.','Same phone fixes as TikTok.']},
+  {id:'fb', t:'Facebook Page “Takusut”', d:'On your personal Facebook (PC): ☰ → Pages → Create new Page → name Takusut, category Pet Supplies → Create → profile picture takusut-avatar.png, cover photo takusut-header.png. Then Page → Settings → Linked accounts → Instagram → Connect @takusut. Nobody sees which personal account owns the Page.', files:['takusut-avatar.png','takusut-header.png']}
  ]},
  {id:'s2', short:'Fri 11', title:'Apply to both shops', when:'Fri 11 Dec · about 60 min on PC', items:[
-  {id:'tts', t:'Apply for TikTok Shop', d:'seller-my.tiktok.com → Sign up with the takusut Gmail + business SIM → Local Seller → Enterprise SSM = Sole proprietorship / Partnership; Sdn Bhd = Corporation → upload SSM PDF + IC → SSM number exactly as printed → shop name Takusut → category Pet Supplies → warehouse, pickup and return address = home → Submit → screenshot “Under review”. Then Account → Linked TikTok accounts → Link official account (@takusut).', stuck:['Document “unclear” → retake IC photos in daylight; export the SSM from ezbiz as a PDF, not a phone photo.','“Name mismatch” → use the bank account whose name matches the SSM; if none, open an SME account later and add it then.','“Category requires approval” → pick Pet Supplies → Others for now.','It asks you to link a TikTok account before you can finish → finish the TikTok step first.']},
-  {id:'shp', t:'Apply for Shopee', d:'seller.shopee.com.my → Sign up with the takusut Gmail + business SIM, username takusut → shop name Takusut → pickup = home → turn ON SPX Express and J&T Express → Business information: Business/Company → SSM PDF + IC → Finance → Bank Accounts → Add → Shop Profile → paste the description → Vacation mode OFF. No products yet.', copy:'Takusut — long-hair cat grooming tools. 3-step kit: Brush → Comb → Finish. For Persian, Maine Coon and mixed long-hair cats. Ships from KL within 1 working day.\nTakusut — alat dandanan kucing bulu panjang. Set 3 langkah: Sikat → Sisir → Kemas. Dihantar dari KL dalam 1 hari bekerja.', stuck:['Review takes longer than 5 working days → Seller Centre → Help Centre → chat: “Business verification pending since [date], SSM [number]”. Don’t resubmit; it restarts the queue.']},
+  {id:'tts', t:'Apply for TikTok Shop', d:'seller-my.tiktok.com → Sign up with the takusut Gmail + business SIM → Local Seller → Enterprise SSM = Sole proprietorship / Partnership; Sdn Bhd = Corporation → upload SSM PDF + IC → SSM number exactly as printed → shop name Takusut → category Pet Supplies → warehouse, pickup and return address = home → Submit → screenshot “Under review”. Then Account → Linked TikTok accounts → Link official account (@takusut). Once approved: Shop settings → Shop logo → takusut-avatar.png.', files:['takusut-avatar.png'], stuck:['Document “unclear” → retake IC photos in daylight; export the SSM from ezbiz as a PDF, not a phone photo.','“Name mismatch” → use the bank account whose name matches the SSM; if none, open an SME account later and add it then.','“Category requires approval” → pick Pet Supplies → Others for now.','It asks you to link a TikTok account before you can finish → finish the TikTok step first.']},
+  {id:'shp', t:'Apply for Shopee', d:'seller.shopee.com.my → Sign up with the takusut Gmail + business SIM, username takusut → shop name Takusut → pickup = home → turn ON SPX Express and J&T Express → Business information: Business/Company → SSM PDF + IC → Finance → Bank Accounts → Add → Shop Profile → shop logo takusut-avatar.png + paste the description → Shop Decoration → banner takusut-header.png → Vacation mode OFF. No products yet.', files:['takusut-avatar.png','takusut-header.png'], copy:'Takusut — long-hair cat grooming tools. 3-step kit: Brush → Comb → Finish. For Persian, Maine Coon and mixed long-hair cats. Ships from KL within 1 working day.\nTakusut — alat dandanan kucing bulu panjang. Set 3 langkah: Sikat → Sisir → Kemas. Dihantar dari KL dalam 1 hari bekerja.', stuck:['Review takes longer than 5 working days → Seller Centre → Help Centre → chat: “Business verification pending since [date], SSM [number]”. Don’t resubmit; it restarts the queue.']},
   {id:'c1', claude:1, t:'Tell Claude: both shops “under review”', d:'Or paste the exact rejection text. Don’t re-apply after a rejection before checking with Claude; repeat rejections can lock out the SSM.'}
  ]},
  {id:'s3', short:'Sat 12', title:'Suppliers and forwarder', when:'Sat 12 Dec · about 3 h', items:[
@@ -131,9 +143,9 @@ const SECTIONS = [
   {id:'pk1', t:'Kraft mailer boxes 24×13×5 cm × 200', d:'Plain kraft, E-flute. Buy only from sellers with ★4.8+, 1k+ sold, shipping from Malaysia.'},
   {id:'pk2', t:'A6 thermal label printer (RM200 or less)', d:'Listing must say it supports TikTok Shop & Shopee AWB.'},
   {id:'pk3', t:'Labels, tape, filler and a phone tripod', d:'A6 thermal sticker 100×150 × 500 · kraft paper tape × 2 · crinkle paper shred 1 kg · table phone tripod.'},
-  {id:'cv1', t:'Canva: round sticker 5 × 5 cm', d:'White circle, TAKUSUT bold in #2E2A26, “Tak kusut lagi.” small underneath → Download → PDF Print with crop marks.'},
-  {id:'cv2', t:'Canva: insert card 10.5 × 14.8 cm', d:'Background #F6F1EA, card text from decisions/10-packaging-insert.md, Apps → QR Code → https://takusut.com/guide → PDF Print.'},
-  {id:'pr', t:'Order prints on Shopee', d:'“sticker printing custom round 5cm” × 500 and “flyer printing A6 300gsm” × 300. Upload the PDFs in the order chat.'}
+  {id:'cv1', t:'Sticker print file: ready, no Canva needed', d:'The 5 cm round sticker (Comb cat + TAKUSUT + “Tak kusut lagi.”) is already made. Download takusut-sticker-5cm.svg (PNG as backup) for the print order below.', files:['takusut-sticker-5cm.svg','takusut-sticker-5cm.png']},
+  {id:'cv2', t:'Canva: insert card 10.5 × 14.8 cm', d:'Background #F6F1EA → Uploads → takusut-logo.png top-left → card text from decisions/10-packaging-insert.md → font Figtree (or Poppins), text #2E2A26, step numbers #A9552C → Apps → QR Code → https://takusut.com/guide → Download PDF Print. Test-scan the QR with 2 phones.', files:['takusut-logo.png']},
+  {id:'pr', t:'Order prints on Shopee', d:'“sticker printing custom round 5cm” × 500 (matte white, send takusut-sticker-5cm.svg) and “flyer printing A6 300gsm” × 300 (send the Canva PDF). Ask both for a digital proof before printing.'}
  ]},
  {id:'s6', short:'Wed 16', title:'Dashboard and guide online', when:'Wed 16 Dec · about 40 min on PC', items:[
   {id:'db1', t:'Deploy the dashboard', d:'Follow README → “Dashboard: deploy”, steps 1–4. D1 Console: open 0001_schema.sql on GitHub → Raw → copy → Execute; then 0002_seed.sql. Allow the Cloudflare GitHub app for project-side only. Production branch: claude/new-session-6eyphe. Zero Trust plan: Free.', stuck:['Any error → screenshot it and send it to Claude.','Zero Trust asks for a card → enter it; the Free plan costs RM0.']},
@@ -153,7 +165,7 @@ const SECTIONS = [
  {id:'s8', short:'Launch', title:'Stock lands → go live', when:'Target arrival Mon 28 Dec · launch Mon 4 Jan', items:[
   {id:'qc', t:'Quality check (about 45 min)', d:'Every slicker: press 3 times, all pins go below the pad · 20 brushes: light stroke on your forearm, no scratches · ruler on 3 brushes, pins 14 mm+ (write it down) · drop 3 from 1 m, no cracks · fingernail along 20 combs of each type, no burrs · weigh one kit and one packed mailer. Log it in Inventory → QC log.', stuck:['More than 5% of any item fails → stop and send Claude photos + counts.']},
   {id:'ph', t:'Photos and B-roll (about 2 h, daylight)', d:'Shot lists in decisions/06-listings.md: 9 images, 10 clips, hands only. Use the measured pin length and weights in the size chart.'},
-  {id:'li', t:'Listings on TikTok Shop and Shopee', d:'Copy from decisions/06-listings.md. Stock: Kit = kits on hand − 10; 2-Cat Kit and Brush only = spare slickers. Upload only now: the 120-day fee waiver starts at the first upload.'},
+  {id:'li', t:'Listings on TikTok Shop and Shopee', d:'Copy from decisions/06-listings.md. Images use the Oat & Ginger colours with takusut-logo.png top-left. Stock: Kit = kits on hand − 10; 2-Cat Kit and Brush only = spare slickers. Upload only now: the 120-day fee waiver starts at the first upload.'},
   {id:'c5', claude:1, t:'Send Claude both product links + the QC numbers', d:'Claude checks everything before launch.'},
   {id:'af', t:'Affiliate setup', d:'TikTok Seller Center → Affiliate (decisions/07, steps 1–3): open collaboration 15%, samples ON, approval Manual · targeted plan T1-Launch 20% · Shop Ads commission 10%.'},
   {id:'vo', t:'Launch voucher on both shops', d:'RM5 off, minimum spend RM39, 300 claims, Day 1 to Day 14.'},
@@ -175,6 +187,8 @@ const DATES = [['10 Jan','Day 7 gate'],['18 Jan','CNY air top-up check (/reorder
 const ALL = SECTIONS.flatMap(s => s.items.map(i => ({...i, sec:s})));
 
 const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CAT = (ink, acc, cut) => `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18 62 V36 L24 12 L42 27 H58 L76 12 L82 36 V62 Z" fill="${ink}" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/><path d="M34 42 q5 -5 10 0 M56 42 q5 -5 10 0" fill="none" stroke="${cut}" stroke-width="3.5" stroke-linecap="round"/><path d="M47 50 h6 l-3 3 z" fill="${acc}"/>${[20,28,36,44,52,60,68,76].map(x=>`<rect x="${x}" y="60" width="4" height="22" rx="2" fill="${ink}"/>`).join('')}</svg>`;
+const REPO = 'https://github.com/harisforges/project-side/blob/claude/new-session-6eyphe/site/brand/';
 const tick = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 let canWrite = true, saveMsg = '', openSec = null;
 
@@ -186,8 +200,9 @@ function render(){
  const ans = QS.map((q,k) => S.status['q'+(k+1)] ? (k+1)+S.status['q'+(k+1)] : null);
  const ansLine = ans.every(Boolean) ? ans.join(' ') : '';
  const savedTxt = saveMsg || (S.saved ? 'Saved ' + esc(S.saved) : 'Ticks save automatically');
- let h = `<div class="top"><div><h1>Takusut launch checklist</h1><p class="sub">From the SIM to Day 1. Tick as you go; it saves for your PC and phone.</p></div><div class="save" aria-live="polite">${savedTxt}</div></div>`;
- h += `<div class="grid"><div><section class="hero">`;
+ const dark = matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme !== 'light' || document.documentElement.dataset.theme === 'dark';
+ let h = `<div class="top"><div><div class="brandrow">${dark ? CAT('#F6F1EA','#F2B66D','#1d1a17') : CAT('#2E2A26','#A9552C','#F6F1EA')}<h1>Takusut launch checklist</h1></div><p class="sub">From the SIM to Day 1. Tick as you go; it saves for your PC and phone.</p></div><div class="save" aria-live="polite">${savedTxt}</div></div>`;
+ h += `<div class="grid"><div><section class="hero"><div class="wm">${CAT('#F6F1EA','#F2B66D','#2E2A26')}</div>`;
  if (next){
   h += `<div class="lab">Next up · ${esc(next.sec.when)}</div><h2>${esc(next.t)}</h2>${next.d ? `<p>${esc(next.d)}</p>` : ''}<button class="big" data-goto="${next.id}">Open this step</button>`;
  } else {
@@ -200,7 +215,7 @@ function render(){
   const open = openSec ? openSec === s.id : s.id === curSec;
   return `<details class="sec" id="${s.id}"${open?' open':''}><summary><div><h2>${esc(s.title)}</h2><div class="when">${esc(s.when)}</div></div><span class="pill${all?' done':''}">${n} / ${s.items.length}</span></summary>${s.items.map(i => {
    const on = !!S.done[i.id];
-   return `<div class="item${on?' on':''}${i.claude?' claude':''}" id="i-${i.id}"><button class="cb" data-tick="${i.id}" aria-pressed="${on}" aria-label="Done: ${esc(i.t)}">${tick}</button><div><div class="it">${esc(i.t)}${i.claude?'<span class="tag">Send to Claude</span>':''}</div>${i.d?`<div class="dd">${esc(i.d)}</div>`:''}</div>${(!on && (i.copy||i.stuck)) ? `<div class="body">${i.copy?`<pre>${esc(i.copy)}</pre><button class="btn" data-copy="${i.id}">Copy text</button>`:''}${i.stuck?`<details class="stuck"><summary>If stuck</summary><ul>${i.stuck.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`:''}</div>` : ''}</div>`;
+   return `<div class="item${on?' on':''}${i.claude?' claude':''}" id="i-${i.id}"><button class="cb" data-tick="${i.id}" aria-pressed="${on}" aria-label="Done: ${esc(i.t)}">${tick}</button><div><div class="it">${esc(i.t)}${i.claude?'<span class="tag">Send to Claude</span>':''}</div>${i.d?`<div class="dd">${esc(i.d)}</div>`:''}${(!on && i.files)?`<div class="files">${i.files.map(f=>`<a href="${REPO+f}">${esc(f)}</a>`).join('')}</div>`:''}</div>${(!on && (i.copy||i.stuck)) ? `<div class="body">${i.copy?`<pre>${esc(i.copy)}</pre><button class="btn" data-copy="${i.id}">Copy text</button>`:''}${i.stuck?`<details class="stuck"><summary>If stuck</summary><ul>${i.stuck.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`:''}</div>` : ''}</div>`;
   }).join('')}</details>`;
  }).join('');
  h += `</div><aside><section class="panel"><h3>Status for Claude</h3><p class="hint">Pick one per line, then copy your answers into the chat.</p>`;
