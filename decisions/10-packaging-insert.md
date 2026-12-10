@@ -8,7 +8,7 @@ Date: 13 Nov 2026 · Status: **DECIDED**. Budget line: packaging RM250, label pr
 | Item | Spec | Qty (first order) | Est. cost (assumption) |
 |---|---|---|---|
 | **Mailer box** | Kraft corrugated **E-flute** tuck-front mailer, inner **24 × 13 × 5 cm** (fits the 19 cm comb with room), **plain kraft**, no print | 200 | RM0.70–1.00 each → ~RM180 |
-| **Logo sticker** | Round **5 cm**, matte white, black "TAKUSUT" wordmark + "Tak kusut lagi." | 500 | ~RM40 (local sticker printer on Shopee) |
+| **Logo sticker** | Round **5 cm**, matte white. Print file: `site/brand/takusut-sticker-5cm.svg` (Comb cat mark + TAKUSUT + "Tak kusut lagi.", decision 12) | 500 | ~RM40 (local sticker printer on Shopee) |
 | **Insert card** | **A6 (10.5 × 14.8 cm)**, 300 gsm, single-sided colour, matte | 300 | ~RM30–45 |
 | Void fill | Crinkle kraft paper shred, 1 kg | 1 | ~RM15 |
 | Courier label | Thermal **A6 (100 × 150 mm)** labels for the label printer | 500 roll | ~RM25 |
@@ -49,7 +49,7 @@ Date: 13 Nov 2026 · Status: **DECIDED**. Budget line: packaging RM250, label pr
 │ it fast. 🐾                            │
 └───────────────────────────────────────┘
 ```
-- **Fonts:** one sans (Canva "Inter" or "Poppins"). Colours from item 6: bg `#F6F1EA`, text `#2E2A26`, accent `#C9744A`.
+- **Fonts:** Figtree (fallback Poppins). Colours from decision 12: bg `#F6F1EA`, text `#2E2A26`, accent `#A9552C`. Logo: `site/brand/takusut-logo.png` top-left.
 - **QR:** points to `https://takusut.com/guide`. Make it in Canva (Apps → QR code). Test-scan it with 2 phones before printing.
 - **Not on the card** (platform rules):
   - no request for reviews in exchange for anything

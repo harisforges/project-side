@@ -44,7 +44,7 @@ Nearly every blocker comes from one of these items being missing. Collect them a
 1. **Log out of your personal TikTok first:** TikTok → Profile → ☰ → Settings and privacy → scroll down → **Log out**. Having two accounts on one device during sign-up is a common cause of extra checks.
 2. TikTok → **Sign up** → **Use phone or email** → **Phone** → enter the **business SIM number** → enter the 6-digit SMS code.
 3. Birthday: your real one. Password: new, saved in your password manager.
-4. Username: `takusut` (fallback `takusut.my`).
+4. Username: `takusut` (fallback `takusut.my`). Profile photo: `site/brand/takusut-avatar.png` (download it from GitHub to your phone first).
 5. Profile → **Edit profile**:
    - Name: `Takusut`
    - Bio:
@@ -241,8 +241,8 @@ Buy from sellers with **★4.8+**, **1k+ sold** and **shipping from Malaysia**:
 | `phone holder tripod table` | 1 (for packing videos and product photos) |
 
 **Canva (free)**
-1. **Sticker:** canva.com → Create a design → Custom size **5 × 5 cm** → white circle → text `TAKUSUT` (bold, colour `#2E2A26`) and under it `Tak kusut lagi.` (small) → **Share → Download → PDF Print** (tick crop marks).
-2. **Insert card:** Custom size **10.5 × 14.8 cm** → background `#F6F1EA` → copy the card text from `decisions/10-packaging-insert.md` → **Apps → QR Code** → URL `https://takusut.com/guide` → Download **PDF Print**.
+1. **Sticker:** no Canva needed. The print file is ready: `site/brand/takusut-sticker-5cm.svg` (PNG backup `takusut-sticker-5cm.png`). Download it from GitHub (open the file → **Download raw file**) and send it to the sticker printer. Full brand kit and colours: `decisions/12-brand-identity.md`.
+2. **Insert card:** canva.com → Custom size **10.5 × 14.8 cm** → background `#F6F1EA` → **Uploads** → upload `site/brand/takusut-logo.png` → place it top-left → copy the card text from `decisions/10-packaging-insert.md` → font **Figtree** (fallback Poppins), text `#2E2A26`, step numbers in `#A9552C` → **Apps → QR Code** → URL `https://takusut.com/guide` → Download **PDF Print**.
 3. **Order prints** on Shopee: search `sticker printing custom round 5cm` (500 pcs) and `flyer printing A6 300gsm` (300 pcs). Upload your PDFs in the chat or order form.
 
 ---

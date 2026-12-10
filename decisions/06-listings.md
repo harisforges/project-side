@@ -88,7 +88,7 @@ Set dandanan 3 langkah untuk kucing bulu panjang (Persian, Maine Coon, kacukan).
 
 | # | Shot | Canva brief |
 |---|---|---|
-| 1 | **Hero:** all 3 tools laid flat, slicker in front, at a 15° angle | Template: plain background `#F6F1EA`. Top-left logo "TAKUSUT". Bottom bar: "3-Step Long-Hair Kit". No price, no fake badges |
+| 1 | **Hero:** all 3 tools laid flat, slicker in front, at a 15° angle | Template: plain background `#F6F1EA`. Top-left logo: `site/brand/takusut-logo.png`. Bottom bar: "3-Step Long-Hair Kit". No price, no fake badges |
 | 2 | **Problem/solution:** hand holding the slicker full of fur next to a matted fur clump | Text: "Knots start near the skin." / "Reach them with 15mm pins." |
 | 3 | **Self-cleaning:** 2-frame: finger on button → fur sliding off the retracted pins | Text: "Push. Fur off. Done." |
 | 4 | **Pin close-up:** macro of coated pin tips | Text: "Coated tips — gentle on skin" |
@@ -138,7 +138,7 @@ Save into the shared Google Drive folder `Takusut/B-roll/` and share view links 
 
 ## Haris: exact steps to execute (after stock passes QC)
 1. **Shoot** images 1–9 and B-roll 1–10 (about 2 h). Measure the real sizes for the chart.
-2. **Canva:** create a 1080×1080 design → brand colours `#F6F1EA` (bg), `#2E2A26` (text), `#C9744A` (accent) → build the 9 images with the briefs above → download PNGs.
+2. **Canva:** create a 1080×1080 design → brand colours `#F6F1EA` (bg), `#2E2A26` (text), `#A9552C` (accent); font Figtree (fallback Poppins); upload `site/brand/takusut-logo.png` (see decision 12) → build the 9 images with the briefs above → download PNGs.
 3. **TikTok Seller Center → Products → Add new product:**
    - Category: Pet Supplies → Dog & Cat Grooming
    - Title: paste the TikTok title

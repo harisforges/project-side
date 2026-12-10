@@ -13,3 +13,4 @@
 | 09 | 2026-11-13 | Bilingual auto-replies, 10 quick replies, refund rules, packing-video habit; honest-review ask only, no incentives | Decided | High | — |
 | 10 | 2026-11-13 | Plain kraft E-flute mailer 24×13×5 + logo sticker + A6 QR insert → takusut.com/guide (written: site/guide/index.html); ~RM1.25/kit packaging | Decided | High | — |
 | 11 | 2026-11-13 | No TikTok/Shopee API integration now; CSV import + daily form. Revisit TikTok in-house API after Day 45 if > 20 orders/day | Decided | Med-high | — |
+| 12 | 2026-12-10 | Brand identity chosen by Haris: Logo 4 "Comb cat" + wordmark (Figtree 800, outlined), tagline "Tak kusut lagi. / No more tangles.", Theme A Oat & Ginger (#F6F1EA #2E2A26 #A9552C #E8DCCB #F2B66D). Accent #C9744A → #A9552C for contrast. Files in site/brand/ | Chosen | High (usability) / Med (distinctiveness until MyIPO figurative search) | — |

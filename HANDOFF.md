@@ -51,3 +51,4 @@ Then:
 
 ## Update 10 Dec (later)
 - Haris: **restart the plan from scratch, starting around 28 Dec 2026.** RESTART-PLAN.md dates (Day 1 = 4 Jan) are superseded. A scheduled message fires 28 Dec 09:00 MYT to re-plan from Part 0.
+- **Brand identity chosen 10 Dec:** Logo 4 Comb cat · Tagline 1 "Tak kusut lagi." · Theme A Oat & Ginger. See `decisions/12-brand-identity.md`; files in `site/brand/` (avatar, logo light/dark, mark, 5 cm sticker, header). Accent is now `#A9552C`.
