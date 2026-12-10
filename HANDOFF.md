@@ -4,6 +4,7 @@ Read this right after `CLAUDE.md`. It tells a new Claude session where things st
 
 ## Where everything lives
 - `CLAUDE.md`: operating brief (role, constraints, plan, rules)
+- `RESTART-PLAN.md` (10 Dec): **new order and dates** for the RUNBOOK steps. 12.12 dropped, projected Day 1 = 4 Jan 2027, 8 Jan sea order replaced by an 18 Jan CNY air top-up check
 - `RUNBOOK.md`: **the A-to-Z plan Haris follows.** Parts 0–8, with 📤 checkpoints where Haris reports back
 - `decisions/00-decisions-log.md` + `decisions/01–11`: every decision with reasoning, sources and steps
 - `research/`: item-1 validation data (`01-product-validation-template.xlsx/.csv`), supplier quote template
@@ -44,3 +45,6 @@ Then:
 - One complete, detailed plan with "if stuck" fixes. **Avoid back-and-forth**; anticipate blockers.
 - Decide; only ask (A–D, recommended first) for unrecoverable spend, account risk, or legal/tax.
 - Haris uploads files to GitHub (web upload) or pastes in chat. Uploads sometimes arrive as `name (1).xlsx`; merge them into the canonical file.
+
+## 10 Dec session
+- Status questions sent to Haris; answers pending. Once they arrive: update `RESTART-PLAN.md` dates, set `last_sea_order_before_cny` in `dashboard/config/rules.json` to match decision 5 there, and log the 10 Dec decisions in `decisions/00-decisions-log.md`.
