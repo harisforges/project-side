@@ -52,3 +52,4 @@ Then:
 ## Update 10 Dec (later)
 - Haris: **restart the plan from scratch, starting around 28 Dec 2026.** RESTART-PLAN.md dates (Day 1 = 4 Jan) are superseded. A scheduled message fires 28 Dec 09:00 MYT to re-plan from Part 0.
 - **Brand identity chosen 10 Dec:** Logo 4 Comb cat · Tagline 1 "Tak kusut lagi." · Theme A Oat & Ginger. See `decisions/12-brand-identity.md`; files in `site/brand/` (avatar, logo light/dark, mark, 5 cm sticker, header). Accent is now `#A9552C`.
+- **Checklist re-dated 11 Dec:** Part 0 = Mon 28 Dec, pay stock Mon 4 Jan, arrival target Thu 14 Jan, **Day 1 = Mon 18 Jan 2027**. Gates: Day 7 = 24 Jan, Day 21 = 7 Feb (CNY), Day 30 = 16 Feb, Day 45 = 3 Mar, Day 60 = 18 Mar. First order expected ~170 kits (not 120) to last through the 1688 CNY shutdown; needs Haris's OK before paying. RESTART-PLAN.md and rules.json not yet updated (28 Dec run).
