@@ -386,7 +386,7 @@ VIEWS.inventory = {
       <div class="grid">${stat('Kits possible', fmt(r.kits_possible), 'min of components')}${stat('Days of cover', r.days_cover ?? '–', `at ${r.orders_per_day} orders/day`)}
         ${stat('Incoming (open POs)', fmt(r.incoming_kits) + ' kits')}${stat('Suggested reorder', fmt(r.suggested_kits) + ' kits', `by ${r.mode}, lead ${r.lead_days} days`)}</div>
       ${r.alert ? `<ul class="calls" style="margin-top:10px"><li class="p${r.alert.priority}"><span class="tag">stock</span><span>${esc(r.alert.message)}</span></li></ul>` : ''}
-      <p class="small muted">Last pre-CNY sea order must be paid by ${esc(r.cny_cutoff)}.</p>
+      <p class="small muted">1688 suppliers closed for Chinese New Year: ${esc(r.cny_shutdown)}. Post-CNY reorder check: ${esc(r.post_cny_reorder_check)}.</p>
       <h3>Components on hand</h3>
       <form id="f-inv" class="entry card">${s.inventory.map((i) => field(i.sku, `${i.sku} – ${i.name}`, { type: 'number', step: 1, value: i.on_hand })).join('')}<button class="primary">Update stock</button></form>
       <h2>Purchase orders</h2>

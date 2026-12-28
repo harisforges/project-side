@@ -53,3 +53,10 @@ Then:
 - Haris: **restart the plan from scratch, starting around 28 Dec 2026.** RESTART-PLAN.md dates (Day 1 = 4 Jan) are superseded. A scheduled message fires 28 Dec 09:00 MYT to re-plan from Part 0.
 - **Brand identity chosen 10 Dec:** Logo 4 Comb cat · Tagline 1 "Tak kusut lagi." · Theme A Oat & Ginger. See `decisions/12-brand-identity.md`; files in `site/brand/` (avatar, logo light/dark, mark, 5 cm sticker, header). Accent is now `#A9552C`.
 - **Checklist re-dated 11 Dec:** Part 0 = Mon 28 Dec, pay stock Mon 4 Jan, arrival target Thu 14 Jan, **Day 1 = Mon 18 Jan 2027**. Gates: Day 7 = 24 Jan, Day 21 = 7 Feb (CNY), Day 30 = 16 Feb, Day 45 = 3 Mar, Day 60 = 18 Mar. First order expected ~170 kits (not 120) to last through the 1688 CNY shutdown; needs Haris's OK before paying. RESTART-PLAN.md and rules.json not yet updated (28 Dec run).
+
+## 28 Dec 2026 (scheduled restart ran)
+- Checklist state: **nothing ticked**; Q1 = A (no SIM/accounts), Q7 = A. Dates unchanged (Day 1 = **18 Jan 2027**).
+- New: `decisions/13-restart-cny.md` (timeline, CNY shutdown ~25 Jan–22 Feb, first-order size options), `RESTART-PLAN.md` rewritten for the 28 Dec start.
+- Dashboard: `rules.json` day1_default 2027-01-18, `inventory.supplier_shutdown` + `post_cny_reorder_check` replace the 8 Jan sea cut-off (rules.js alerts + ration message; tests 9/9 pass); no-transfer months Jan–Feb 2027; `0002_seed.sql` timeline/events re-dated. `/reorder` command updated.
+- **Waiting on Haris:** first-order size (A 170 recommended / B 200 / C 120) before Mon 4 Jan; status Q2–Q6 assumed A because Q1 = A.
+- Next Claude checkpoints: supplier quotes (~2 Jan) → pick supplier + final qty; shop application results.

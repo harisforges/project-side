@@ -61,10 +61,24 @@ test('reorder alert at 25 days cover, air vs sea', () => {
   assert.equal(r2.mode, 'sea');
 });
 
+test('CNY shutdown alerts: before close, during (low cover), at reopening', () => {
+  const inv = [{ sku: 'SLK', on_hand: 200 }, { sku: 'COMB2', on_hand: 200 }, { sku: 'COMBF', on_hand: 200 }];
+  const pre = reorderCheck({ cfg, today: '2027-01-20', inventory: inv, purchaseOrders: [], metrics: { orders_7d_avg: 2 } });
+  assert.equal(pre.alert.priority, 3); assert.match(pre.alert.message, /suppliers close/);
+  assert.equal(pre.cny_shutdown, '2027-01-25 to 2027-02-22');
+  const low = [{ sku: 'SLK', on_hand: 40 }, { sku: 'COMB2', on_hand: 40 }, { sku: 'COMBF', on_hand: 40 }];
+  const mid = reorderCheck({ cfg, today: '2027-02-05', inventory: low, purchaseOrders: [], metrics: { orders_7d_avg: 2 } });
+  assert.equal(mid.alert.priority, 2); assert.match(mid.alert.message, /no restock possible/); assert.doesNotMatch(mid.alert.message, /Air top-up/);
+  const quiet = reorderCheck({ cfg, today: '2027-02-05', inventory: inv, purchaseOrders: [], metrics: { orders_7d_avg: 2 } });
+  assert.equal(quiet.alert, null);
+  const reopen = reorderCheck({ cfg, today: '2027-02-22', inventory: inv, purchaseOrders: [], metrics: { orders_7d_avg: 2 } });
+  assert.match(reopen.alert.message, /Raya stock/);
+});
+
 test('runAll produces a top action', () => {
-  const out = runAll({ cfg, today: '2026-11-14', settings: {}, kpis: [], creators: [], adsLog: [], inventory: [], purchaseOrders: [], gateState: [], tasks: [{ id: 1, date: '2026-11-14', title: 'Send RFQs', done: 0 }], unitEcon: { tiktok: TT, shopee: TT } });
+  const out = runAll({ cfg, today: '2027-01-07', settings: {}, kpis: [], creators: [], adsLog: [], inventory: [], purchaseOrders: [], gateState: [], tasks: [{ id: 1, date: '2027-01-07', title: 'Send RFQs', done: 0 }], unitEcon: { tiktok: TT, shopee: TT } });
   assert.ok(out.top_action);
-  assert.equal(out.day_number, -11);
+  assert.equal(out.day_number, -10); // 7 Jan, with Day 1 = 18 Jan default
 });
 
 test('csv: quotes, BOM, DD/MM/YYYY, header aliases', () => {

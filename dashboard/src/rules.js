@@ -210,18 +210,29 @@ export function reorderCheck({ cfg, today, inventory = [], purchaseOrders = [], 
   const mode = metrics.orders_7d_avg >= I.sea_switch_when_orders_7d_avg ? 'sea' : 'air';
   const lead = mode === 'sea' ? I.sea_lead_days : I.air_lead_days;
   const needKits = Math.max(0, Math.ceil(rate * (lead + I.cover_target_days_after_arrival) * (1 + I.spare_pct / 100) - kitsPossible - incomingKits));
-  const daysToCnyCutoff = diffDays(I.last_sea_order_before_cny, today);
+  const shut = I.supplier_shutdown || {};
+  const daysToShutdown = shut.from ? diffDays(shut.from, today) : null;
+  const inShutdown = shut.from && shut.to && today >= shut.from && today < shut.to;
+  const daysToReorderCheck = I.post_cny_reorder_check ? diffDays(I.post_cny_reorder_check, today) : null;
   let alert = null;
+  const ration = `Suppliers closed for CNY until ~${shut.to}: no restock possible. Stop new free samples, hold GMV Max flat, reorder the day they reopen.`;
   if (daysCover !== null && daysCover <= I.air_top_up_below_days_cover && incomingKits === 0)
-    alert = { priority: 1, message: `Stock covers only ${daysCover} days (${kitsPossible} kits). Air top-up now (air top-up reserve). Run /reorder.` };
+    alert = inShutdown
+      ? { priority: 1, message: `Stock covers only ${daysCover} days (${kitsPossible} kits). ${ration}` }
+      : { priority: 1, message: `Stock covers only ${daysCover} days (${kitsPossible} kits). Air top-up now (air top-up reserve). Run /reorder.` };
   else if (daysCover !== null && daysCover <= I.reorder_at_days_cover && incomingKits === 0)
-    alert = { priority: 2, message: `Reorder: ${daysCover} days of cover left (≤ ${I.reorder_at_days_cover}). Suggested ${needKits} kits by ${mode}. Run /reorder.` };
-  else if (daysToCnyCutoff >= 0 && daysToCnyCutoff <= 14)
-    alert = { priority: 3, message: `CNY: last sea order must be paid by ${I.last_sea_order_before_cny} (${daysToCnyCutoff} days). Run /reorder.` };
+    alert = inShutdown
+      ? { priority: 2, message: `${daysCover} days of cover left. ${ration}` }
+      : { priority: 2, message: `Reorder: ${daysCover} days of cover left (≤ ${I.reorder_at_days_cover}). Suggested ${needKits} kits by ${mode}. Run /reorder.` };
+  else if (daysToShutdown !== null && daysToShutdown >= 0 && daysToShutdown <= 10)
+    alert = { priority: 3, message: `CNY: 1688 suppliers close ~${shut.from} until ~${shut.to}. Anything not shipped by then waits. Run /reorder now.` };
+  else if (daysToReorderCheck !== null && daysToReorderCheck >= -7 && daysToReorderCheck <= 3)
+    alert = { priority: 3, message: `Suppliers reopen ~${I.post_cny_reorder_check}: reorder for Raya stock. Run /reorder.` };
+
   return {
     kits_possible: kitsPossible, components: Object.keys(I.components_per_kit).map((sku) => ({ sku, on_hand: onHand(sku) })),
     orders_per_day: rate, days_cover: daysCover, incoming_kits: incomingKits, mode, lead_days: lead,
-    suggested_kits: needKits, cny_cutoff: I.last_sea_order_before_cny, alert,
+    suggested_kits: needKits, cny_shutdown: shut.from ? `${shut.from} to ${shut.to}` : null, post_cny_reorder_check: I.post_cny_reorder_check || null, alert,
   };
 }
 

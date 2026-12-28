@@ -2,7 +2,7 @@
   "_readme": "Edit thresholds here, then redeploy (npm run deploy). /daily, /weekly, /gate and /reorder read this same file. Dates are YYYY-MM-DD in Malaysia time.",
 
   "launch": {
-    "day1_default": "2026-11-26",
+    "day1_default": "2027-01-18",
     "_day1_note": "Day 1 is stored as a dashboard setting (Settings → Day 1). It moves if stock arrives late; all gate dates follow it."
   },
 
@@ -89,7 +89,8 @@
     "cover_target_days_after_arrival": 45,
     "spare_pct": 5,
     "sea_switch_when_orders_7d_avg": 5,
-    "last_sea_order_before_cny": "2027-01-08",
+    "supplier_shutdown": { "from": "2027-01-25", "to": "2027-02-22", "_note": "1688 Chinese New Year close, assumption until supplier quotes confirm. Nothing ships from China in this window." },
+    "post_cny_reorder_check": "2027-02-22",
     "components_per_kit": { "SLK": 1, "COMB2": 1, "COMBF": 1 },
     "extra_slicker_share_of_orders": 0.15
   },
@@ -111,6 +112,6 @@
     "tax_reserve_pct": 10,
     "ecomforges_split_pct": 50,
     "ecomforges_split_pct_above_20k": 70,
-    "no_transfer_months": ["2026-12", "2027-01"]
+    "no_transfer_months": ["2027-01", "2027-02"]
   }
 }
