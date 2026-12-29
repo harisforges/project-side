@@ -1,3 +1,19 @@
+# ⏸ TAKUSUT IS PAUSED (since 29 Dec 2026)
+
+Haris paused the business "for a while until I say something". **Do no Takusut work and send no Takusut reminders until Haris says "start again".**
+
+**When Haris says "start again":**
+1. Day 0 = that day. Re-date everything from the checklist's **Get ready** section: Get ready (day 0) → social accounts + shop applications (day +1) → suppliers (day +2) → quotes (by day +5) → pay (day +7) → packaging (+7 to +8) → dashboard/admin (+9 to +11) → stock lands (~+17) → **Day 1 ≈ +21**. Gates follow Day 1 (+6, +20, +29, +44, +59).
+2. Read the checklist artifact (https://claude.ai/artifact/6p5mwE9KG3WEZ3QHykprHb) state JSON. **Keep all ticks and status answers.** Currently nothing is ticked; Q1 = A, Q7 = A.
+3. Recheck the calendar against the new dates: Chinese New Year (1688 shutdown ~25 Jan–22 Feb 2027), Ramadan (~8 Feb) and Raya (~10 Mar) 2027, paydays, mega sales. Redo the first-order size (decision 13) for whatever supply gap applies then. If the restart is after ~Mar 2027, the CNY logic no longer applies; size for normal air/sea lead times.
+4. Re-verify fees and policies (TikTok commission rate, the Platform Support Fee waiver, SST on shipping) before relying on them; they will be stale.
+5. Update RESTART-PLAN.md, rules.json (day1_default, supplier_shutdown), 0002_seed.sql timeline, the checklist (remove the PAUSED line in the subtitle, re-date the sections) and this file; commit and push to claude/new-session-6eyphe.
+6. Then message Haris: open status questions (A–D), any spend decision, and the next steps from Get ready with if-stuck fixes.
+
+The open spend decision from 28 Dec (first order: A 170 / B 200 / C 120 kits) was **not answered**. Re-ask it on restart with fresh numbers.
+
+---
+
 # Handoff: state of the project (written 10 Dec 2026, last confirmed progress 13 Nov 2026)
 
 Read this right after `CLAUDE.md`. It tells a new Claude session where things stand.

@@ -202,7 +202,7 @@ function render(){
  const ansLine = ans.every(Boolean) ? ans.join(' ') : '';
  const savedTxt = saveMsg || (S.saved ? 'Saved ' + esc(S.saved) : 'Ticks save automatically');
  const dark = matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme !== 'light' || document.documentElement.dataset.theme === 'dark';
- let h = `<div class="top"><div><div class="brandrow">${dark ? CAT('#F6F1EA','#F2B66D','#1d1a17') : CAT('#2E2A26','#A9552C','#F6F1EA')}<h1>Takusut launch checklist</h1></div><p class="sub">Plan starts Mon 28 Dec. Done something early? Tick it anyway; it saves for your PC and phone.</p></div><div class="save" aria-live="polite">${savedTxt}</div></div>`;
+ let h = `<div class="top"><div><div class="brandrow">${dark ? CAT('#F6F1EA','#F2B66D','#1d1a17') : CAT('#2E2A26','#A9552C','#F6F1EA')}<h1>Takusut launch checklist</h1></div><p class="sub">PAUSED since 29 Dec. When you say “start again”, Claude restarts the dates from Get ready on that day. Ticks are kept.</p></div><div class="save" aria-live="polite">${savedTxt}</div></div>`;
  h += `<div class="grid"><div><section class="hero"><div class="wm">${CAT('#F6F1EA','#F2B66D','#2E2A26')}</div>`;
  if (next){
   h += `<div class="lab">Next up · ${esc(next.sec.when)}</div><h2>${esc(next.t)}</h2>${next.d ? `<p>${esc(next.d)}</p>` : ''}<button class="big" data-goto="${next.id}">Open this step</button>`;
